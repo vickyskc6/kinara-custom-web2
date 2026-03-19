@@ -1,0 +1,34 @@
+.mobileWraper>.mobleNumber_tenDigit{
+    
+width: 160px;
+}
+.mobileWraper{
+    display: flex;
+}
+.emailWraper .antdRF_input_txt.ant-input,
+.ant-input-number-input{
+    width: 250px !important;
+    height: 0%;
+}
+.editable.DocList_content{
+    width: 330px;
+    display: flex;
+    align-items: flex-end;
+    justify-content:space-between;
+}
+.emailWraper .ant-form-item-label, .ant-form-item-control-wrapper{
+    width: 100%;
+    display: block;
+}
+.emailWraper .ant-row.ant-form-item{
+    width: 255px;
+    line-height: 0px;
+}
+.editEmail{
+    font-weight: 700;
+}
+@media (max-width:330px){
+    .editable.DocList_content{ 
+        width:auto;
+    }
+}

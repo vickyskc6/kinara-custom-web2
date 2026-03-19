@@ -1,0 +1,18 @@
+.currentAddress_label {
+  font-weight: 800;
+  font-size: 21px;
+  line-height: 29px;
+  max-width: 346px;
+}
+.showAddressDetails {
+  width: 210px;
+  height: auto;
+  word-break: break-word;
+}
+@media (max-width: 480px) {
+  .currentAddress_label,
+  .showAddressDetails {
+    line-height: 20px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,63 @@
+.uploadfailure_wraper {
+  width: 374px;
+  display: flex;
+  flex-flow: column wrap;
+  height: 496px;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 24px;
+  padding: 3px;
+
+}
+.uploaderFailure_header,
+.uploaderFailure_footer {
+  width: 374px;
+  height: 245px;
+}
+.uploaderFailure_header {
+  background: #cc363f;
+  border-radius: 18px 18px 0px 0px;
+  color: #ffffff;
+}
+.uploaderFailure_footer {
+  background: #ffffff;
+  border-radius: 0px 0px 18px 18px;
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  justify-content: space-evenly;
+  color: var(--bg-dark);
+}
+.header_section {
+  height: 100%;  display: flex;
+  flex-flow: column wrap;
+  justify-content: space-around;
+  margin: auto;
+  align-items: center;
+}
+.failureIcon{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    text-align: center;
+}
+.uploadFail_img {
+    margin-top: 31%;
+    margin-left: 2%;
+}
+
+.failureIcon>.closeIncon{
+    margin-left: -19%;}
+@media (max-width:380px){
+  .uploadfailure_wraper,.uploaderFailure_header,.uploaderFailure_footer{
+    max-width: 90vw;
+    font-size: 18px;
+
+  }
+  .failureIcon{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+  }
+}

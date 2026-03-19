@@ -1,0 +1,321 @@
+.ard {
+  width: 296px;
+  height: 476px;
+  /* border-radius: 20px; */
+  /* background: #FFFFFF; */
+  /* border-radius: 18px 18px 0px 0px; */
+  /* background-color: yellow; */
+}
+
+._inner {
+  width: 294px;
+  height: 119px;
+  background-color: #87c89e;
+  border-radius: 10px 10px 0px 0px;
+}
+
+._depth_inner_card {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: center;
+  align-content: center;
+  /* padding: 10px 10px 0px 0px; */
+  /* background-color: violet; */
+  /* background-color: yellow */
+}
+
+._start {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  justify-content: "center";
+  border-radius: 20px;
+}
+
+.monthly_emi_num {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: 800;
+  font-size: 35px;
+  line-height: 33px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.monthly_emi_text {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 21px;
+  line-height: 29px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.overall_loan_amount {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: 800;
+  font-size: 35px;
+  line-height: 33px;
+  text-align: center;
+  color: #484848;
+}
+
+.overall_loan_text {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 18px;
+  line-height: 29px;
+  text-align: center;
+  color: #484848;
+}
+
+.name_text {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 18px;
+  line-height: 29px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.mini_text {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: center;
+  color: #484848;
+}
+
+.accept_text {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 10px;
+  line-height: 29px;
+  text-align: center;
+  color: #ffffff;
+  white-space: pre-wrap;
+}
+
+.accept_change_text {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 10px;
+  line-height: 29px;
+  text-align: center;
+  color: #484848;
+  white-space: pre-wrap;
+}
+/* ******************************** */
+/*   combo loan css  */
+/* ******************************** */
+
+.combo_loanContainer {
+  padding: 0;
+  margin: 0;
+  width: 286px;
+  height: 476px;
+  background-color: #ffffff;
+  box-shadow: 0px 6px 30px rgba(0, 0, 0, 0.06);
+  border-radius: 18px;
+}
+.loanAmount_container {
+  background-color: var(--green-color);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  flex: 1;
+  color: #ffffff;
+}
+
+.loanAmount {
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 33px;
+}
+.combo_header {
+  display: flex;
+  gap: 1px;
+  height: 118px;
+}
+.monthlyEmi,
+.mdTxt,
+.approx {
+  font-size: 15px;
+  font-weight: 600;
+}
+.hervikas {
+  height: 30px;
+  background-color: var(--bg-dark);
+  color: #ffffff;
+  text-align: center;
+  padding-top: 3px;
+}
+.loanAmtDetails_container {
+  flex: 1;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.combo_footer {
+  display: flex;
+  gap: 1px;
+  background-color: #c4c4c4;
+  flex-wrap: wrap;
+}
+.footerAmt {
+  font-size: 21px;
+  color: var(--bg-dark);
+  font-weight: 800;
+  padding-top: 10px !important;
+  margin: 0 !important;
+}
+.loanAmount_container > * {
+  padding: 0px;
+  margin: 0px;
+}
+.loanAmtDetails_container > div > * {
+  padding: 0;
+}
+.combo_tenure {
+  font-size: 15px;
+  font-weight: 800;
+  text-align: center;
+}
+.tenureInterestTxt {
+  font-size: 12px;
+  font-weight: 600;
+  /* margin-bottom: .5px; */
+}
+.comboBtn {
+  background: #ffffff;
+  border: 1.8px solid #cc363f;
+  box-sizing: border-box;
+  border-radius: 30px;
+  width: 90px;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--bg-dark);
+  outline: none;
+}
+.comboBtn:hover {
+  color: #ffffff;
+  background: var(--green-color);
+  border: 1.8px solid var(--green-color);
+}
+
+.combo_header:nth-child(1) {
+  border-radius: 18px 0px 0px 0px;
+  overflow: hidden;
+}
+.loanAmount_container:last-child {
+  border-radius: 0px 18px 0px 0px;
+  overflow: hidden;
+}
+.tenureInterestTxt:first-child{
+  border-bottom: 0px;
+}
+.loanTypeTxt{
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center; 
+  margin: 0 auto;
+}
+
+
+.loanCard-container{
+  height:409px ;
+  width:286px ;
+  background-color:#ffff;
+  box-sizing: border-box;
+  border-radius: 12px;
+  color: var(--bg-dark);
+  overflow: hidden;
+  margin: auto;
+}
+.limitAmt{
+  height: 114px;
+  width: 100%;
+  background-color:var(--green-color) ;
+  color: white;
+  font-weight: 400;
+  text-align: center;
+}
+.limit-Rupee,.limit-text,.body-text,.body-Rupee{
+  padding: 0%;
+  margin: 0%;
+}
+.limit-Rupee{
+  font-size: 40px;
+}
+.limit-text{
+  font-size: 21px;
+}
+.loanCard-footer{
+  width: 100%;
+  height: 265px;
+  background-color: inherit;
+  color: inherit;
+  
+}
+.disbursementAmt{
+  text-align: center;
+}
+.body-text{
+  font-size: 18px;
+}
+.body-Rupee{
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+.loanAmt-tenure{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.tenure-subContainer:nth-child(2){flex: 2;}
+.tenure-subContainer:nth-child(1){
+  flex: 3;
+}
+
+.tenureNum,.leftAlign-amount{
+  font-size:var(--lg-text);
+}
+.smText{
+  font-size: var(--sm-text);
+}
+.mdText{
+  font-weight: 400;
+}
+.leftAlign-amount{
+  font-weight: 800;
+}
+.mdText{
+  font-size: 21px;
+}
+
+.importantTxt{
+  max-width: 350px;
+  font-size: var(--md-text);
+  font-weight:400;
+  color: var(--dark-text);
+  word-break: break-word;
+}
+.importantTxt p {
+  padding: 0;
+  margin: 0;
+
+}

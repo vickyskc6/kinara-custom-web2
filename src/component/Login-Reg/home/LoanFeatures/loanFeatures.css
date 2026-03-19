@@ -1,0 +1,9 @@
+.features{
+    width: auto;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    font-size: 18px;
+    line-height: 25px;
+    padding: 3%;
+}

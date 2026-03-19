@@ -1,0 +1,17 @@
+.uploader_labelIconWraper{
+    width: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px auto auto 20px;
+}
+.showIcon_addressDocs{
+    font-weight: 800;
+    font-size: 18px;
+    line-height: 25px;
+    font-family: var(--font-family);
+}
+
+.HideIcon_addressDocs{
+    display: none;
+}

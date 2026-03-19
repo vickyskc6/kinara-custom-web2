@@ -1,0 +1,50 @@
+.show_Year_month {
+    box-sizing: border-box;
+    width: 120px;
+    height: 120px;
+    background-color: #ffffff;
+    color: var(--dark-text);
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    border: none;
+    outline: none;
+    cursor: pointer;
+  }
+  #Year_color_add {
+    background-color: var(--bg-dark);
+    color: #ffffff;
+  }
+
+  .show_year {
+    visibility: visible;
+    position: relative;
+    left: 38px;
+    top: -15px;
+  }
+  .hide_year {
+    visibility: hidden;
+  }
+  .numbers_Year {
+    font-size: 54px;
+    line-height: 74px;
+    font-family: var(--font-family);
+    margin-top: -22px;
+    margin-bottom: -7px;
+  }
+  
+  .years_letters {
+    font-size: var(--md-text);
+    line-height: var(--md-height);
+    font-family: var(--font-family);
+  }
+  #smallText{
+    font-size:13px;
+  }
+  #numbers_YearStyleOverride{
+    line-height: 85px;
+    margin-bottom: 0px ;
+    padding: 0px;
+  }

@@ -1,0 +1,32 @@
+.loan_range{
+    width: 91px;
+    height: 91px;
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    font-family: var(--font-family);
+    color: #ffffff;
+    background-color:var(--bg-dark);
+}
+.loan_laks{
+    font-size: 41px;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+    height: 43px;
+    font-weight: 400;
+    font-family: var(--dark-text);
+    font-style: var(--font-style);
+}
+.money_sign{
+    position: relative;
+    left: -18%;
+    top: -2%;
+    margin-bottom: -16%;
+}
+.laks_letter{
+    font-size: 15px;
+    line-height: 20px;
+    font-family: var(--font-family);
+}

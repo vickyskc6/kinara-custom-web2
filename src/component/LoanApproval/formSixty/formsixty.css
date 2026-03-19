@@ -1,0 +1,197 @@
+.formSixtyContainer {
+  max-width: 600px;
+  margin: auto;
+  background-color: #ffff;
+  padding-left: 2%;
+  font: 15px 'Times New Roman';
+}
+.formParent {
+  max-height: 75vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+.formTitle {
+  font-weight: 900 !important;
+  width: 94%;
+}
+.formheader {
+  text-decoration: underline;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 900 !important;
+}
+.declaration {
+  font-size: 16px;
+  font-weight: 900;
+}
+.redTxt {
+  background-color: transparent;
+  color: red;
+}
+.formnameAddr {
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  line-height: 1.5em;
+}
+.dateplace > div {
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-block;
+  width: 45%;
+}
+.countersContainer {
+  counter-reset: details;
+  font-size: 15px;
+  margin: 19px;
+  line-height: 2em;
+}
+.intendText {
+  margin-left: 35px;
+}
+.line {
+  width:76%;
+  border: none;
+  border-bottom: 1px solid black;
+}
+.rightAlign {
+  text-align: right;
+}
+.formname {
+  font-size: medium;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.leftAlign {
+  text-align: left;
+}
+.counters::before {
+  counter-increment: details;
+  content: counter(details) ". ";
+}
+.dateplace {
+  max-width: 600px;
+}
+.lightText{font-weight: 300;}
+.footer {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 5%;
+}
+
+@media (max-width: 480px) {
+  .formTitle {
+    width: 75%;
+    font-size: 18px;
+    margin: auto;
+  }
+  .formheader{font-size: 15px;margin-top: 4% !important;}
+  .declaration{
+      padding: 4%;
+      font-size: 14px;
+  }
+  .countersContainer{
+    font-size: 13px;
+    font-weight: 600;
+
+  }
+  .leftAlign{
+      margin-left: 4%;
+  }
+  .footer{
+      font-size: 13px;
+      margin: auto auto 5% 4%;
+  }
+  .dateplace > div{
+    font-size: 11px;
+    font-weight: 900;
+    width: 44%;
+  }
+  .formnameAddr{font-size: 11px;}
+}
+@media (max-width:850px) {
+  .countersContainer{
+    font-size: 14px;
+  }
+  .formTitle{
+    font-size: 1.3em;
+  }
+    .formParent{max-height: 65vh;}
+    .mobileViewFomrSixty{
+      max-height: 54vh;
+    }
+}
+
+
+/* address declaration  */
+
+.addrContainer{
+  max-width: 700px;
+  min-width: 600px;
+}
+
+.addrHeading{
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary-color);
+  text-align: center;
+}
+
+
+
+.inlinePara{display:flex;flex-wrap: wrap;}
+.inlinePara>p{
+  flex:1 1 50%;
+  min-width: 50%;
+}
+.addrSection{
+  max-width: 80%;
+  margin: auto;
+  font-size: 16px;
+  line-height: 5px;
+  color: var(--dark-text);
+  font-weight: 500;
+}
+.addrSection>div{
+  line-height: 1.5rem;
+}
+.addrSection>div>p{line-height: auto; font-weight: 500;}
+@media (max-width:850px) {
+  .inlinePara>p{min-width: 51%;}
+  .addrContainer{
+    max-width: 80vw;
+    min-width:75vw;
+  }
+  .addrContainer>div{width: 100%;}
+  .addrSection{max-width: 90%;}
+  .addrSection>div{
+    line-height: auto;
+  }
+}
+.toContainer>p{
+  line-height: 10px;
+}
+@media (min-width:850px) {.ovdCheck{margin: 2em auto auto 2em !important;}}
+
+
+/* ovd id proof number */
+.idProofNum{
+  display: flex;
+  flex-wrap: wrap;
+}
+.idProofNum > *:nth-child(1){
+  flex: 1 1 30%;
+}
+.idProofNum > *:nth-child(2){
+  flex: 1 1 70%;
+}
+.ovdDecFooter{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+.ovdDecFooter>div>p{ line-height: 1em !important;}
+.ovdDecFooter> *:nth-child(1) {
+  margin-bottom:15px ;
+}
+

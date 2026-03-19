@@ -1,0 +1,128 @@
+._Card{
+    width: 374px;
+    height:300px;
+    background: red;
+    border-radius: 100px
+    
+}
+._inner_card{
+    width: 374px;
+
+    height: 150px;
+     background: #CC363F;
+     border:30;
+    
+     /* background: yellow; */
+    border-radius: 12px 12px 0px 0px
+}
+._depth_inner_card{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: center;
+    align-content: center
+}
+._start_grid{
+    display: flex;
+    flex-grow: 1;
+    flex-direction: column;
+    justify-content: "center";
+    background: red;
+}
+
+.monthly_emi_num {
+    font-family: var(--font-family);
+    
+    font-style: normal;    
+    font-weight: 800;
+    font-size: 30px;
+    line-height: 41px;
+    text-align: center;
+    color: #FFFFFF;
+}
+.monthly_emi_text {
+    font-family: var(--font-family);
+    font-style: normal;    
+    font-weight: normal;
+    font-size: 21px;
+    line-height: 29px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+
+
+.body_text {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: normal;
+    font-size: 24px;
+    line-height: 33px;
+    text-align: center;
+    color: #484848;
+}
+
+
+
+
+.overall_loan_amount{
+    font-family: var(--font-family);
+    font-style: normal;    
+    font-weight: 800;
+    font-size: 35px;
+    line-height: 33px;
+    text-align: center;
+    color: #484848;
+}
+.overall_loan_text {
+    font-family: var(--font-family);
+    font-style: normal;    
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 29px;
+    text-align: center;
+    color: #484848;
+}
+.name_text{
+    font-family: var(--font-family);
+    font-style: normal;    
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 29px;
+    text-align: center;
+    color: #FFFFFF; 
+}
+
+.mini_text {
+    font-family: var(--font-family);
+    font-style: normal;    
+    font-weight: normal;
+    font-size: 12px;
+    line-height: 16px;
+    text-align: center;
+    color: #484848;
+}
+.accept_text{
+    font-family: var(--font-family);
+    font-style: normal;    
+    font-weight: normal;
+    font-size: 21px;
+    line-height: 29px;
+    text-align: center;
+    color: #FFFFFF;
+}
+.accept_change_text{
+    font-family: var(--font-family);
+    font-style: normal;    
+    font-weight: normal;
+    font-size: 21px;
+    line-height: 29px;
+    text-align: center;
+    color: #484848;
+}
+.kinara_GstLogo{
+    width: 128px;
+    filter: brightness(11);
+    margin-left: 32%;
+}

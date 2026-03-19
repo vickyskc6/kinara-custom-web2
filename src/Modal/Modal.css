@@ -1,0 +1,21 @@
+.Modal {
+    position: absolute;
+    top:0%;
+    left: 0%;
+    right: 0%;
+    bottom: 0%;
+    background-color: rgba(0, 0, 0, 0.69) ;
+}
+.spinner_Modal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   margin-top: 241px;
+}
+.children{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 77px;
+}
+.ReactModal__Overlay{z-index: 2;}

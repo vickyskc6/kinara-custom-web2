@@ -1,0 +1,60 @@
+.lg-btn {
+  min-width: 180px;
+  max-width: 180px;
+  min-height: 36px;
+  background: var(--primary-color);
+  border-radius: 1000px;
+  font-family: var(--primary-color);
+  font-style: var(--font-syle);
+  font-weight: var(--font-weight);
+  font-size: 18px;
+  color: #ffffff !important;
+  border: none;
+  cursor: pointer;
+  line-height: 17px;
+  outline: none;
+  border: none;
+}
+button:hover {
+  color: white;
+}
+.addClass {
+  background-color: rgba(152, 152, 152, 1);
+  cursor: not-allowed;
+}
+.addSymbols {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+#smallText {
+  font-size: 16px;
+}
+.buttonLoading {
+  cursor: progress;
+}
+
+.buttonLoading {
+  cursor: progress;
+  background-color: #ad0d1b;
+}
+.x-longBtn {
+  min-width: 286px;
+  max-width: 299px;
+}
+
+
+.callUsRedirect {
+  display: flex;
+  height: -webkit-fill-available;
+  color: white;
+  justify-content: center;
+  align-items: center;
+}
+.callUsRedirect:hover {
+  color: #ffffff;
+}
+.isMobileButton{
+  width: 115px;
+  font-size: 15px;
+}

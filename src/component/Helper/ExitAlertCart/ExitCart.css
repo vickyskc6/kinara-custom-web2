@@ -1,0 +1,120 @@
+.Card_center{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.exit_cart {
+  width: 374px;
+  
+  background-image:linear-gradient(var(--primary-color) 50%, #ffffff 50%);
+  border-radius: 18px;
+  font-size: 21px;
+  line-height: 29px;
+  box-sizing: border-box;
+}
+
+.top_section {
+  width: 303px;
+  height: 262px;
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+.body_section {
+  height: 248px;
+  width: 303px;
+  margin: 5% auto auto;
+}
+.body_txt {
+  margin-bottom: 15%;
+}
+.body_buttons{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.back{
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    background-color:var(--primary-color) ;
+    border: none;
+    color: #ffffff;
+    font-size: 20px;
+}
+.exit {
+  width: 141px;
+  height: 45px;
+  background: #ffffff;
+  border: 1.5px solid var(--primary-color);
+  box-sizing: border-box;
+  border-radius: 30px;
+  font-family: Avenir;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 29px;
+  color:var(--dark-text);
+ 
+}
+.exit:hover{
+  color: #ffffffff;
+  background-color: var(--primary-color);
+}
+
+
+.singleExit_container{
+  min-width: 374px;
+  box-sizing: border-box;
+  border-radius: 10px;
+}
+
+.top_container_bottom_container_singleExit{
+  width: 100%;
+  background:var(--primary-color);
+  border-radius: 10px 10px 0 0;
+}
+
+.top_container_bottom_container_singleExit> div{
+  justify-content: space-around;
+  display: flex;
+  flex-flow: column wrap;
+  padding: 12px;
+  align-items:center;
+  font-size: 19px;
+  box-sizing: border-box;
+  line-height: normal;
+  color: #ffff;
+}
+
+.top_container_bottom_container_singleExit>div> h3{
+  color: #ffffff;
+}
+.bottom_container_singleExit{
+  width: 100%;
+  border-radius: 0 0 10px 10px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.singleExit_buttons > button{
+  background-color: var(--primary-color);
+  color: #ffffff;
+}
+@media (max-width: 330px) {
+
+  .singleExit_container{
+    max-width: 370px;
+  }
+  .top_container_bottom_container_singleExit> div {
+    font-size: 15px;
+    line-height: 31px;
+  }
+
+}

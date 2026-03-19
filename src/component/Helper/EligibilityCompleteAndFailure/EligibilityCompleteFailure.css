@@ -1,0 +1,57 @@
+.eligibilitySucess_wraper {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100vw;
+  box-sizing: border-box;
+  overflow: hidden;
+  margin-top: 5%;
+}
+.message_wraper {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-flow: column wrap;
+  font-family: var(--font-family);
+  word-break: break-word;
+  color: var(--dark-text);
+}
+.message_wraper {
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 33px;
+}
+.eligibilityMuted_text {
+  font-size: 21px;
+  line-height: 29px;
+  font-weight: 400;
+}
+@media only screen and (min-width: 850px) {
+  .message_wraper {
+    width: 350px;
+    min-height: 391px;
+  }
+  #isSingleMsgCenterAlign{
+    margin-top: 100px;
+  }
+}
+
+@media only screen and (max-width: 850px) {
+  .eligibilitySucess_wraper {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .message_wraper {
+    line-height: 20px !important;
+    width: 310px;
+    height: auto !important;
+  }
+  .message_wraper>p {
+    line-height: 25px;
+    font-size: 19px;
+  }
+
+}

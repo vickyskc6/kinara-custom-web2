@@ -1,0 +1,157 @@
+.text_setter {
+  font-family: var(--fontFamily);
+  /* font-style: normal;
+    font-weight: 200;
+    font-size: 16px;
+    line-height: 20px;
+    color: #484848; */
+  font-style: normal;
+  font-weight: normal;
+  font-size: 15px;
+  line-height: 26px;
+  color: #484848;
+}
+
+.first_text {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 24px;
+  line-height: 35px;
+  color: #484848;
+}
+
+.netBankingText {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 30px;
+  color: #484848;
+}
+
+.headerOne {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 21px;
+  line-height: 29px;
+  color: #484848;
+}
+
+.text_setters {
+  font-family: var(--fontFamily);
+  font-style: normal;
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 20px;
+  color: #484848;
+}
+
+.wrapper {
+  display: flex;
+  /* flex-flow: row wrap; */
+  flex-direction: row;
+  /* justify-content: space-between; */
+  width: 411px;
+}
+.bank_total_declared {
+  font-family: var(--fontFamily);
+  font-style: normal;
+  font-weight: 900;
+  font-size: 21px;
+  letter-spacing: 2px;
+  line-height: 30px;
+  color: #484848;
+}
+
+.shadeValue {
+  width: 30px;
+  height: 30px;
+  background: gray;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  line-height: 25px;
+}
+
+.NumberValue {
+  width: 30px;
+  height: 30px;
+  background: var(--bg-dark);
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  line-height: 25px;
+}
+
+.letterSymbol {
+  display: flex;
+  width: 280px;
+  justify-content: space-between;
+  height: 60px;
+}
+.letterSymbolTamil {
+  display: flex;
+  width: 320px;
+  justify-content: space-between;
+  height: 60px;
+}
+
+.remove {
+  width: 60px;
+  height: 18px;
+  border: 1px solid #cc363f;
+  box-sizing: border-box;
+  border-radius: 10px;
+  font-size: 12px;
+  display: flex;
+  justify-content: center;
+  align-self: initial;
+  line-height: 16px;
+  cursor: pointer;
+}
+
+.bankIndepthContainer {
+    max-height: 61vh;
+    width: 310px;
+    margin-top: 2%;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+.bankDocUploadContainer{
+  margin-top: 1%;
+  width: 325px;
+  text-align:left;
+  min-height: 60vh;
+}
+@media (max-width: 850px) {
+  .bankDocUploadContainer{
+    max-height: 55vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+
+  }
+
+  .mobileDoc_container>.bankDocUploadContainer{
+    min-height: 52vh;
+    max-height: 52vh;
+    margin: auto;
+  }
+  .bankIndepthContainer {
+    max-height: 52vh;
+  }
+  .second_Account_type {
+    font-size: 18px;
+  }
+}
+/* .text {
+    display: flex;
+    width: 600px
+} */

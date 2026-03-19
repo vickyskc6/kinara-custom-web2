@@ -1,0 +1,55 @@
+.kyc_content {
+  display: flex;
+  justify-content: center;
+  flex-flow: column wrap;
+  align-items: center;
+}
+.spinner_image img {
+  width: 100%;
+  background-color: transparent;
+
+}
+
+.kyc_message {
+  font-size: 24px;
+  line-height: 33px;
+  max-width: 340px;
+  text-align: center;
+}
+.tickMark_kyc {
+  height: 250px;
+  display: flex;
+  width: 100px;
+  justify-content: center;
+  align-items: center;
+}
+.kyc_container {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+@media (min-width: 850px) {
+  .kyc_container {
+    margin-top: 13%;
+  }
+ 
+
+}
+@media (max-width: 850px) {
+  .spinner_image img {
+    height: 30vh;
+  }
+  .kyc_message {font-size: 22px;}
+}
+@media (max-width: 540px) {
+  .tickMark_kyc {
+    height: 200px;
+  }
+}
+@media (max-width: 480px) {
+  .tickMark_kyc {
+    height: 155px;
+  }
+}
+@media (max-height:515px){
+ .kyc_container{ max-height: 50vh;}
+}

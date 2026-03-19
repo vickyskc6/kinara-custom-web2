@@ -1,0 +1,33 @@
+.avgMonthTurnOver_Wraper {
+  height: 360px;
+}
+
+@media only screen and (max-width: 850px) {
+  .avgMonthTurnOver_Wraper {
+    height: 320px;
+  }
+}
+.bottom_label_numberToLetter {
+  margin-top: 30px;
+  text-align: center;
+}
+@media only screen and (max-width: 540px) {
+  .bottom_label_numberToLetter {
+    margin: 17px 17px 17px 7px;
+  }
+}
+
+@media only screen and (max-width: 540px) {
+  .numToLetter_moneySign {
+    font-size: 18px;
+  }
+}
+
+.monthWithSymbol {
+    margin-right: -5%;
+  }
+@media only screen and (max-width: 480px) {
+  .monthWithSymbol {
+    margin-right: 8%;
+  }
+}

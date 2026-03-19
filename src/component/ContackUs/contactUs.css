@@ -1,0 +1,189 @@
+.contactUs_wraper {
+  display: flex;
+  height: 600px;
+  justify-content: space-around;
+  align-items: center;
+  overflow-y: visible;
+}
+
+.contactUslabelName_wraper {
+  display: flex;
+  text-align: center;
+  flex-flow: column wrap;
+  align-items: center;
+  width: 411px;
+  font-weight: 800;
+}
+.cotactUsTopLabel,
+.mobileView {
+  font-size: 30px;
+  line-height: 41px;
+}
+.cotactUsTopLabel.mobileView,
+.callBtn_mobileView {
+  display: none;
+}
+.cotactUs_Number {
+  font-size: 36px;
+  line-height: 49px;
+}
+.contactUs_small_text {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: normal;
+  margin: -20px auto 25px auto;
+}
+.contactUs_emailLabel {
+  font-size: 21px;
+  line-height: 15px;
+}
+.contactUs_emailLabel.email {
+  color: var(--primary-color);
+}
+
+#tamilLangContactUs {
+  line-height: 30px;
+}
+.discondinue {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-flow: column wrap;
+  height: 13vh;
+}
+
+@media only screen and (max-width: 850px) {
+  .cotactUs_Number {
+    margin-bottom: 10px;
+  }
+  .cotactUsTopLabel.mobileView {
+    display: contents;
+    font-size: 30px;
+    line-height: 41px;
+    font-weight: 800;
+  }
+  .callBtn_mobileView {
+    display: flex;
+    height: 45px;
+    margin-bottom: 10px;
+  }
+  .contactUs_small_text {
+    margin: auto;
+  }
+  .cotactUsTopLabel {
+    display: none;
+  }
+  .contactUs_wraper {
+    display: flex;
+    height: 650px;
+    flex-flow: column wrap;
+    justify-content: space-around;
+    align-items: center;
+    margin-left: -15px;
+    overflow-y: visible;
+  }
+
+  .contactUs_wraper > div > img {
+    width: 340px;
+    margin-top: -40px;
+    margin-bottom: 0px;
+  }
+  .contactUslabelName_wraper {
+    margin-top: -60px;
+  }
+  .existing_LabelName{
+    margin-top: -45px;
+  }
+  .existCust {
+    font-size: 21px !important;
+  }
+}
+@media only screen and (max-width: 630px) {
+  .cotactUs_Number {
+    font-size: 30px;
+    line-height: 20px;
+  }
+
+  .contactUs_wraper {
+    text-align: center;
+    overflow-y: visible;
+    height: auto;
+  }
+  .contactUs_wraper > div > img {
+    margin-top: 0;
+  }
+
+  .contactUslabelName_wraper {
+    margin-top: 0px;
+    max-width: 325px;
+    margin-bottom: 25px;
+  }
+  .cotactUsTopLabel.mobileView {
+    font-size: 24px;
+  }
+}
+.existCust {
+  font-size: 21px;
+}
+.existCUstMobile {
+  max-width: 79vw;
+  font-size: 15px;
+  line-height: 33px;
+  font-weight: 800;
+}
+
+@media only screen and (min-width: 570px) {
+  .existCUstMobile{
+    max-width:50vw ;
+    font-size: 19px;
+    text-align: center;
+    font-weight: 800;
+  }
+  .tamilLangExist{
+    max-width: 60vw;
+    font-size: 15px;
+    line-height: 29px;
+  
+  }
+}
+
+.perdixStatus{
+  max-width: 100vw;
+  text-align: -webkit-center;
+}
+@media (max-height:615px) {
+  .perdixContact{height: 62vh;}
+}
+.perdixContact{
+  justify-content: space-evenly;
+  min-height:62vh !important;
+}
+.perdixBold{
+  font-weight: 800;
+}
+.perdixInfo{font-size: 18px;}
+@media only screen and (max-width: 850px) {
+  .perdixBold{font-size: 18px;}
+  .perdixInfo{font-size: 17px;}
+}
+@media only screen and (max-width: 330px) {
+  
+  
+  .perdixContact{
+    justify-content:'';
+    height: auto;
+  }
+  .contactUs_wraper {
+    text-align: center;
+    font-size: 20px;
+  }
+  .contactUs_small_text {
+    width: 270px;
+    margin: auto;
+  }
+  #tamilLangContactUs {
+    font-size: 18px;
+  }
+}
+
+.existCust{line-height: 35px;}

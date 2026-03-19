@@ -1,0 +1,8 @@
+.welcom_wraper{
+    margin-bottom: 3%;
+}
+@media only screen and (min-width:850px){
+    .welcom_wraper{
+        margin-bottom: 0px;
+    }
+}

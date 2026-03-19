@@ -1,0 +1,50 @@
+@media (min-width:850px) {
+    .field-officer {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        height: 80vh;
+        padding: 40px;
+    }
+    .field-pic {
+        flex: 50%;
+        justify-content: center;
+        margin-left: 190px;
+    }
+    .fieldOfficerMessage {
+        font-family: var(--font-family);
+        font-style: normal;
+        font-weight: 800;
+        font-size: 24px;
+        line-height: 33px;
+        display: flex;
+        align-items: center;
+        text-align: center
+    }
+}
+
+@media (max-width: 850px) {
+    .field-officer {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+        height: 70vh;
+        padding: 40px;
+    }
+    .field-pic {
+        flex: 50%;
+        justify-content: space-around;
+    }
+    .fieldOfficerMessage {
+        font-family: var(--font-family);
+        font-style: normal;
+        font-weight: normal;
+        font-size: 24px;
+        line-height: 33px;
+        display: flex;
+        align-items: center;
+        text-align: center
+    }
+}

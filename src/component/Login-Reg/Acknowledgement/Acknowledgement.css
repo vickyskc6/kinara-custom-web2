@@ -1,0 +1,55 @@
+.ack_link,
+a {
+  font-family: Avenir;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 21px;
+  line-height: 29px;
+  margin: auto;
+}
+
+.ack_link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10%;
+  height: 59px;
+}
+@media only screen and (min-width: 300px) and (max-width: 530px) {
+  .ack_link {
+    margin-top: 20%;
+    display: flex;
+    justify-content: center;
+    width: 300px;
+    padding: 11px;
+    height: 150px;
+  }
+}
+
+.ack_wraper {
+  display: flex;
+  flex-flow: column wrap;
+  width: 534px;
+  justify-content: center;
+}
+
+.ack_link a {
+  color: rgba(2, 130, 255, 1);
+  font-size: 25px;
+  text-decoration: underline;
+}
+
+@media only screen and (min-width: 850px) {
+  .loginpage_btn {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 225px
+  }
+  
+
+}
+
+@media only screen and (min-width: 320px) {
+
+}
+

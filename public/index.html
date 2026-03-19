@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="Web site created using create-react-app" />
+  <meta name="facebook-domain-verification" content="u78qbpgphe03044tlvuyid1k29sc5j" />
+  <!--
+      manifest.json provides metadata used when your web app is installed on a
+      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
+    -->
+  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+  <!--
+      Notice the use of %PUBLIC_URL% in the tags above.
+      It will be replaced with the URL of the `public` folder during the build.
+      Only files inside the `public` folder can be referenced from the HTML.
+
+      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
+      work correctly both with client-side routing and a non-root public URL.
+      Learn how to configure a non-root public URL by running `npm run build`.
+    -->
+
+  <!-- Google Tag Manager -->
+  <script>
+    // let takeDecisionForId = window.location.href;
+    // let _Id = takeDecisionForId.includes("dev-server") ? "GTM-P75CRNT":"GTM-N89CFSN";
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({
+        "gtm.start": new Date().getTime(),
+        event: "gtm.js",
+      });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s),
+        dl = l != "dataLayer" ? "&l=" + l : "";
+      j.async = true;
+      j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, "script", "dataLayer", "GTM-N89CFSN");
+  </script>
+  <!-- End Google Tag Manager -->
+  <!-- Facebook Pixel Code -->
+
+  <script>
+    if (!window.facebookPixel) {
+      window.facebookPixel = true;
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+      fbq("init", "631362464290991");
+      fbq("track", "PageView");
+      fbq.disablePushState = false;
+    }
+  </script>
+  <noscript><img height="1" width="1" style="display: none"
+      src="https://www.facebook.com/tr?id=631362464290991&ev=PageView&noscript=1" /></noscript>
+  <!-- End Facebook Pixel Code -->
+
+  <!-- Start VWO Async SmartCode -->
+  <script type="text/javascript">
+    window._vwo_code =
+      window._vwo_code ||
+      (function () {
+        var account_id = 619832,
+          settings_tolerance = 2000,
+          library_tolerance = 2500,
+          use_existing_jquery = false,
+          is_spa = 1,
+          hide_element = "body",
+            /* DO NOT EDIT BELOW THIS LINE */ f = false,
+          d = document,
+          code = {
+            use_existing_jquery: function () {
+              return use_existing_jquery;
+            },
+            library_tolerance: function () {
+              return library_tolerance;
+            },
+            finish: function () {
+              if (!f) {
+                f = true;
+                var a = d.getElementById("_vis_opt_path_hides");
+                if (a) a.parentNode.removeChild(a);
+              }
+            },
+            finished: function () {
+              return f;
+            },
+            load: function (a) {
+              var b = d.createElement("script");
+              b.src = a;
+              b.type = "text/javascript";
+              b.innerText;
+              b.onerror = function () {
+                _vwo_code.finish();
+              };
+              d.getElementsByTagName("head")[0].appendChild(b);
+            },
+            init: function () {
+              window.settings_timer = setTimeout(function () {
+                _vwo_code.finish();
+              }, settings_tolerance);
+              var a = d.createElement("style"),
+                b = hide_element
+                  ? hide_element +
+                  "{opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important;}"
+                  : "",
+                h = d.getElementsByTagName("head")[0];
+              a.setAttribute("id", "_vis_opt_path_hides");
+              a.setAttribute("type", "text/css");
+              if (a.styleSheet) a.styleSheet.cssText = b;
+              else a.appendChild(d.createTextNode(b));
+              h.appendChild(a);
+              this.load(
+                "https://dev.visualwebsiteoptimizer.com/j.php?a=" +
+                account_id +
+                "&u=" +
+                encodeURIComponent(d.URL) +
+                "&f=" +
+                +is_spa +
+                "&r=" +
+                Math.random()
+              );
+              return settings_timer;
+            },
+          };
+        window._vwo_settings_timer = code.init();
+        return code;
+      })();
+  </script>
+  <!-- End VWO Async SmartCode -->
+
+
+  <!-- adjust sdk integration script start -->
+  <script>
+    function getPlatform() {
+      const platformString = navigator.userAgentData && navigator.userAgentData.platform || navigator.userAgent
+      if (/iPad|iPhone|iPod/.test(platformString)) { return 'ios' }
+      if (/Android/.test(platformString)) { return 'android' }
+    }
+
+    let adjustPlatform = getPlatform()
+
+    if (adjustPlatform === 'android') { attachAndroidBridgeScripts() }
+
+    function attachAndroidBridgeScripts() {
+      const path = '%PUBLIC_URL%/adjustSDK/';
+      const scriptSources = ['adjust_event.js', 'adjust_third_party_sharing.js', 'adjust_config.js','adjust.js']
+
+      for (let scriptSrc of scriptSources) {
+          let scriptTag = document.createElement('script');
+          scriptTag.defer = true;
+          scriptTag.src = path + scriptSrc;
+          scriptTag.type = "text/javascript";
+          document.head.appendChild(scriptTag);
+      }
+      
+    }
+    </script>
+  <!-- adjust sdk integration script end -->
+  <link rel="icon" type="image/x-icon" href="/src/assets/images/kinaralogo.png">
+  <title>Kinara Customer Web App</title>
+</head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N89CFSN" height="0" width="0"
+      style="display: none; visibility: hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <noscript>You need to enable JavaScript to run this app.</noscript>
+  <div id="root"></div>
+  <!--
+      This HTML file is a template.
+      If you open it directly in the browser, you will see an empty page.
+
+      You can add webfonts, meta tags, or analytics to this file.
+      The build step will place the bundled scripts into the <body> tag.
+
+      To begin the development, run `npm start` or `yarn start`.
+      To create a production bundle, use `npm run build` or `yarn build`.
+    -->
+
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</body>
+
+</html>

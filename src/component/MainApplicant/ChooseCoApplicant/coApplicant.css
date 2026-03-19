@@ -1,0 +1,21 @@
+.chooseCoApp_label {
+  width: 303px;
+  font-family: var(--font-family);
+}
+
+.chooseCoApp_label:nth-child(odd){
+    font-weight: 800;
+    font-size: 21px;
+    line-height: 29px;
+}
+.chooseCoApp_label:nth-child(even){
+  font-size: 16px;
+  font-weight: 400;
+}
+@media (max-width:550px){
+  .chooseCoApp_label,.chooseCoApp_label:nth-child(odd) {
+    font-weight: 800;
+    font-size: 17px;
+    line-height: 21px;
+  }
+}

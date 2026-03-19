@@ -1,0 +1,2943 @@
+[33mcommit 705247eab0d4064720b9299a75250e10f6783d40[m[33m ([m[1;36mHEAD -> [m[1;32mdd[m[33m, [m[1;32mcoApp-kyc-changes[m[33m)[m
+Merge: f8fc549 495b9df
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jan 20 19:41:41 2022 +0530
+
+    merge conflect fixed
+
+[33mcommit f8fc549c5f545381c6b726a67d690052da0bc28a[m[33m ([m[1;32muptoDateCode[m[33m)[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jan 20 17:55:49 2022 +0530
+
+    stl and ltl reduce tenure loan amount dropdown when user select stl these changes added
+
+[33mcommit 495b9dfd1048b1abcd0c2b1200b2cb5bd9d51aa9[m[33m ([m[1;31morigin/coApp-kyc-changes[m[33m)[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jan 13 19:45:56 2022 +0530
+
+    current stage and current task value update when user verify otp
+
+[33mcommit d88548b0cec251cece6be32d207949b93ecda3fb[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jan 13 11:28:59 2022 +0530
+
+    blank screen issue fixed education status
+
+[33mcommit 37f96601f3522bc60212b3019320d65326af9854[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Jan 12 12:26:11 2022 +0530
+
+    adding more params in check eligibility api for new and existing flow
+
+[33mcommit d08ea8c5bc0717410fdd4e17fdf262cec0b132cb[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jan 6 18:37:04 2022 +0530
+
+    eligibility sucess sms send to customer mobile number chagnes done
+
+[33mcommit e237308b12e489d0aa7ff55ddd04025710cf62ac[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jan 6 18:05:43 2022 +0530
+
+    eligibility sucess sms send to customer mobile number chagnes done
+
+[33mcommit 4a00eb288748fbdb187a4c18d6398018c27b183e[m[33m ([m[1;31morigin/master[m[33m, [m[1;32mmaster[m[33m)[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Jan 5 16:49:51 2022 +0530
+
+    stl and ltl changes and existing co applicant addtion and deletion changes ,change tenure chagnes done
+
+[33mcommit f7a09513d34cf5c5a3496ffad11cd51ec07b60e6[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 30 22:10:59 2021 +0530
+
+    eligibility sucess screen language string added
+
+[33mcommit 4e22a877c6b86d0a42c1ad9128f40b99dbae8329[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 30 19:53:13 2021 +0530
+
+    Revert "stl change and address type component duplicate code removed and call comman function call"
+
+[33mcommit f1d3aba556713ba0f3de6763872a753a14d163c9[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 30 18:04:21 2021 +0530
+
+    revert previous commit changes
+
+[33mcommit fb29bd22ae402e559459cb77e795695556a041a3[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Dec 29 18:43:52 2021 +0530
+
+    stl change and address type component duplicate code removed and call comman function call
+
+[33mcommit dcaf4bd93d246fbd4ded1d25f05539c177e81ed7[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 23 20:22:55 2021 +0530
+
+    new customer flow urn details update changes and grafana data mismatch update issue fixed.
+
+[33mcommit eba6d140dc7328fd570871523f161ca711ccaa76[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 16 20:24:39 2021 +0530
+
+    filtering urn payload based on business section business regProof language str added for number field
+
+[33mcommit ede8ca8f88686f3530de5e5aa517bf7ea432e3cc[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Dec 15 20:14:19 2021 +0530
+
+    business details section yes or no option added when gst and msme avail machine detais dont hv btn not wrkg issue fixed
+
+[33mcommit fc397dc08c3185b0a1d0f7b09d2406fc23cc508e[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Dec 14 22:43:44 2021 +0530
+
+    added gst and msme changes ,
+
+[33mcommit 864e73a227c0d825f36af7ce18ce078e65098e1b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 9 20:20:14 2021 +0530
+
+    application source removed from a8 dedupe headers and process definition updated as business loan  unused variables removed
+
+[33mcommit de29ebec653164d1fbd665b522257d5d6712a702[m
+Merge: 485dac4 d82d4e2
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 9 17:33:51 2021 +0530
+
+    applicant and co applicant api changes new brd changes completed for applicant and co applicant section ovd document, moved to pre-disbursement section
+
+[33mcommit 485dac42e56b1835a1b450fec915f609043e78a1[m
+Merge: a536deb 4cbc308
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 30 22:18:39 2021 +0530
+
+    coApp-kcy-changes and prodChagnes files conflict fixed
+
+[33mcommit a536deb90177a02425d38142ec905469734756bf[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 30 21:39:50 2021 +0530
+
+    revised brd chagnes and api changes and revised changes done
+
+[33mcommit d82d4e231c4060fedf0249cda9d63afa3b30ed17[m[33m ([m[1;31morigin/prodChanges[m[33m, [m[1;32mprodChanges[m[33m)[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 30 11:01:38 2021 +0530
+
+    chat bot missing path value added
+
+[33mcommit 8497a80578946c994609bcb179bff87107ead0af[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Nov 29 21:10:13 2021 +0530
+
+    chat bot path added
+
+[33mcommit 4cbc308ed852f739d8b98c8ef51d7f71d5a24c9e[m
+Merge: 219aecf b70bebf
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Nov 26 19:16:36 2021 +0530
+
+    Merge branch 'prodChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into prodChanges
+
+[33mcommit 219aecf20e01d6f30f3bb28472059e8b6e4ed9f5[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Nov 26 19:16:08 2021 +0530
+
+    exist co app flow variable update and browser back button disabled after eligibility complete
+
+[33mcommit 239d9be216729d3bd6a609f6526c09ca5d5a6aa0[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Nov 25 11:21:29 2021 +0530
+
+    ExistingCust_foreclose_Details,ExistingCust_foreLoan_Info,existCust_PresentInfo these variable type update as Json,existCust_coAppInfoOverWrite variable removed
+
+[33mcommit 8b5cf8bb441f7aecf28c5b9a2b575aaddefbbf27[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Nov 24 20:50:21 2021 +0530
+
+    co app existing cust info variable updated chatbot eligibility status value update
+
+[33mcommit 4397d2e86f01acfbdac917ba090e9b814d3dacd4[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Nov 22 16:43:15 2021 +0530
+
+    eligibiltiy status screen browser back issue fixed
+
+[33mcommit aea993af33e0dd295f843ad457438aa8d5d0a90f[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Nov 19 11:08:47 2021 +0530
+
+    remove min-css-plugin package
+
+[33mcommit b70bebfb3aa53d3ca6262c135fdb01d046e3ed4e[m
+Author: karthi keyan <karthikeyan@autonom8.com>
+Date:   Thu Nov 18 16:39:11 2021 +0000
+
+    Update .gitlab-ci.yml
+
+[33mcommit d0306a3a4d5f2e90b19c16abf5a4fa6d62b5ef4c[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Nov 18 19:07:19 2021 +0530
+
+    Re order the files in document list exist card showAddress
+
+[33mcommit 3b3d604261df4d2e964f950083190c95c8aeea12[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Nov 18 18:24:29 2021 +0530
+
+    production movement done higher loan amound disabled
+
+[33mcommit 2ea70697affa179fee8e700daa55ee3f89dcfe24[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Nov 18 18:16:54 2021 +0530
+
+    production movement done higher loan amound disabled
+
+[33mcommit a91e48a35edbcea0747cbf8be69410b831a697cf[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Nov 18 11:50:05 2021 +0530
+
+    higher loan amd stoped
+
+[33mcommit d19f6f2cf356e07ee0c8c25b6e793041840b04a9[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Nov 15 18:04:54 2021 +0530
+
+    kannada language string chagnes done
+
+[33mcommit 03ca4d8f6cb17b129d523dad1eb1459ade1274bc[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Nov 15 14:14:08 2021 +0530
+
+    kannada ,hindi language string added and prod fix addr proof number missing issue fixed
+
+[33mcommit d37a6b784fe49314e42e670585494871071272fd[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Sat Nov 13 21:03:57 2021 +0530
+
+    knaada language string changes done
+
+[33mcommit ce88b5a67154a9fe8f07d8e8d4fb4c0bddb473ae[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Sat Nov 13 12:00:25 2021 +0530
+
+    gurajathi ,telugu ,tamil,hindi language string changes done
+
+[33mcommit 355f2ce9621ffad185ac55daa75ed14affbd78b2[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Nov 11 14:04:38 2021 +0530
+
+    new and existing custoemr flow chagnes done
+
+[33mcommit 427dba21f69032dba5df42f2b0a7db97eeba8631[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Nov 10 11:58:47 2021 +0530
+
+    marathi lng issue fixed
+
+[33mcommit 7c372efcd4b04e05fe386d118cd967e6d1a90945[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 9 18:21:38 2021 +0530
+
+    mobile app issue fixed
+
+[33mcommit 0a0d9c3911976c3fbff3a67fb13fe684e2b71a1e[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 9 13:05:52 2021 +0530
+
+    telugu lanugage strings gramatical error fixed
+
+[33mcommit 110777f98375498a858cc4a738276add2eea01f7[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Nov 8 22:11:26 2021 +0530
+
+    mobile app issue fixed
+
+[33mcommit 314cf3ded2f467f46588694811b1df0eb833c058[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Nov 8 22:07:41 2021 +0530
+
+    mobile app issue fixed
+
+[33mcommit 5a197e90e01a86e22ad3bc5be2c65504d378f3e4[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Oct 27 15:41:54 2021 +0530
+
+    language str mismatch fixed
+
+[33mcommit 15cf1b20e3a7ecd047cb32499b00c6927330efea[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Oct 27 15:29:29 2021 +0530
+
+    language str mismatch fixed
+
+[33mcommit bca53891d0e8ef6d80d8a563df16e951f2ede500[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Oct 26 18:18:45 2021 +0530
+
+    blank screen issue and language string issue fixed
+
+[33mcommit da413801734493db59311181131eda0f3a5ba5a3[m
+Merge: ceffac3 c14f83b
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Oct 26 11:22:44 2021 +0530
+
+    merge conflict not yet review fully
+
+[33mcommit ceffac3945c1b4d15651a1d6f5c2635159d33107[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Oct 25 17:48:55 2021 +0530
+
+    new brd chagnes for applicant co applicant and business details ,pre-disb
+
+[33mcommit c14f83b736fc49199ac9fcb1e04976b2a26d87c8[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Oct 22 11:29:19 2021 +0530
+
+    tamil lng and css issues fixed
+
+[33mcommit 04adfec6bd37816a325cfef4fb521b26b6b34f5f[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Oct 19 14:57:03 2021 +0530
+
+    css issue fixed
+
+[33mcommit d3d8ecafeb320d76ea10d7b9b1a4d84273fc2118[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Oct 18 13:03:24 2021 +0530
+
+    language string and gramatical chagnes done
+
+[33mcommit 7c74b632075b66a7fed1500412c0bed28018c9c7[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Oct 14 15:33:10 2021 +0530
+
+    coAppcontext file added
+
+[33mcommit 8752f53e855a960b23c7c85ae72b79c97b0d6a59[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Oct 11 17:39:59 2021 +0530
+
+    kanada langugae sting correct fixed
+
+[33mcommit cb7533b4a465af5b88b801e293c84ecb9eb71663[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Sat Oct 9 11:33:05 2021 +0530
+
+    marathi lagunage blank screen issue fixed and business addr telugu laguge show instead of gujarthi language uploader file type check added mobile number language string missing issues fixed
+
+[33mcommit d4c2b3fb19e1cb18a1dd0144bc21dcaf7da47f65[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Oct 7 11:56:43 2021 +0530
+
+    e-statement text overflow issue numberToletter changes issues fixed 1000 show in words crore get in toch language string added
+
+[33mcommit 5e8fe37dbd9cf575d45049d1abaf87aa5f4160c5[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Oct 1 11:04:19 2021 +0530
+
+    current stage check without dot issue fixed
+
+[33mcommit 14ab8e5aad697142f21613c723e9f574e9d9ff46[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Oct 1 10:32:35 2021 +0530
+
+    if current stage existing customer info then I will redirect to existing customer panInfo details page and must be  pannumber  is auto populate
+
+[33mcommit 8262e9455eca7aaa5293175818dc12398f6cfb90[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Sep 30 10:52:14 2021 +0530
+
+    accept loan loan amount issue after change the tenure that issue fixed and nominee aadhaar back button issue fixed
+
+[33mcommit ce4a0f906fbd8be2ac09c7e280617fac0eba9561[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Sep 29 16:22:39 2021 +0530
+
+    udogy aadhar error screen added tenure change form submit api failed issue fixed peding transaction issue fixed
+
+[33mcommit ef11c1faadab79e883a30215096da4e8b2d9e2dd[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Sep 27 16:14:00 2021 +0530
+
+    try catch added
+
+[33mcommit 22c7186cf5bc693b18c2c7971885e3c4234975ca[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Sep 27 16:13:29 2021 +0530
+
+    ugyog aadhar error message  added and stop the user if api got failed
+
+[33mcommit 2e84dcfbfd26df19d0732ea027fc9c870a1e2b79[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Sep 22 16:03:09 2021 +0530
+
+    initailRejectCount did not update reason for asycn await not using properly
+
+[33mcommit cc6b9d1309be59e390a39a6d0741ea3a551bd2eb[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Sep 22 14:03:35 2021 +0530
+
+    other btn issue fixed
+
+[33mcommit 4c535e8fcba273247efbb34147beda2c41d21622[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Sep 21 23:06:46 2021 +0530
+
+    msme variable add finbit api issue fixed
+
+[33mcommit 92dc8c337faa0796512dd7f4e796a7bbdf590fad[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Sep 21 22:35:14 2021 +0530
+
+    add new screens
+
+[33mcommit 0cc60b51ffea97e1f4ca484a85d339de86671195[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Sep 20 11:06:53 2021 +0530
+
+    new feature and prodfix
+
+[33mcommit 08251fea691a14d52d4cd8d0fb9b3ad10308c114[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Aug 24 16:52:45 2021 +0530
+
+    resend otp limit added
+
+[33mcommit f95016824f31cf09a7274883ec3d2e77eda08ec7[m
+Merge: 9dcec25 f15b4f1
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Aug 24 11:15:45 2021 +0530
+
+    Merge branch 'machinePropertyChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into prodChanges
+
+[33mcommit 9dcec25c73e691840f7f7aff6b039ccf922b1f24[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Aug 24 11:14:53 2021 +0530
+
+    multiple api call stopped
+
+[33mcommit f15b4f14e3b35eb9e94c588262edd73ca3a1fbe3[m[33m ([m[1;31morigin/machinePropertyChanges[m[33m)[m
+Merge: 9f80ae9 2f294e1
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Aug 24 10:49:55 2021 +0530
+
+    machine property new change
+
+[33mcommit 2f294e18c09057ddd505a42e60ecdc5c192663ac[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Aug 23 19:03:08 2021 +0530
+
+    bug fixed and multip acc added
+
+[33mcommit 9f80ae916fdb8377a8bd462284add583ed0fa506[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon Aug 23 16:47:07 2021 +0530
+
+    machine property changes
+
+[33mcommit b26d14f56bef1607c9e1778a249327ab71e4dfc7[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Aug 19 18:40:00 2021 +0530
+
+    new feature added aadhar card address show with input field before show address form 60 and perdix screen aadhar mask and income vierification section css issue fix udyog aadhar validation aaded
+
+[33mcommit 02f8eaea7b774190d8737e6c874e9db058a1c397[m
+Merge: a5517ff 62c93d6
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Aug 12 19:24:39 2021 +0530
+
+    prod changes done blank screen issue ocr did not return value then user need to enter it manually logic aaded and css changes for income verifiction section mobile number dedupe validation changed (existing logic also works well) eligibility_status value update null issue fixed application id api added
+
+[33mcommit a5517ffe8ca422749c0a41f2c9d578de5faa56df[m[33m ([m[1;31morigin/ProdChanges[m[33m)[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Aug 12 17:29:09 2021 +0530
+
+    prod changes are done in prod changes branch
+
+[33mcommit 95f5adbe3e71592c50b8987cd333c4bf9c7cda1b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Aug 3 11:38:42 2021 +0530
+
+    if any document parser got failed then i have get those via input field
+
+[33mcommit 62c93d6c9719b5731d68da7fe650b2a657713ac6[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jul 22 19:40:19 2021 +0530
+
+    required loan amount validation changed 9999999 and existing custoner foreclosure data if not availabe then i will call details dedupe api
+
+[33mcommit b5260b8148995775042b79eff9d58b758e3a0b72[m
+Merge: 0d55f58 e9e18d3
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jul 15 13:00:13 2021 +0530
+
+    add existing customer flow to prod
+
+[33mcommit e9e18d34329e25c2431f5ffcd89357c893f1454d[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jul 15 11:18:24 2021 +0530
+
+    add google tag production id index.html page inside public folder
+
+[33mcommit dbbc5a8fa196760e154e02c977df88b89c3f4d42[m
+Merge: 6dedb56 7a009bb
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Jul 14 14:39:48 2021 +0530
+
+    Merge branch 'prodChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into prodChanges
+
+[33mcommit 6dedb56fcec380dd65621db5d24abcaf9df5ea4d[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Jul 14 14:06:22 2021 +0530
+
+    co app current stage issue comm score api report id add  business Name max-length changes as 40 sanction details value add
+
+[33mcommit 7a009bb804ad273e2b94325df962f7b372dc5f6f[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Jul 13 14:56:00 2021 +0530
+
+    google tag html changes
+
+[33mcommit 185d197601affbe481a741657e7244d2cc343a4e[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Jul 13 14:24:57 2021 +0530
+
+    while loading spinner page intraction disabled css mobile view alignment fixed aadhar number bother side make as mandatory
+
+[33mcommit 576324e85d76ecf72e65176a2f3e54d6788baae8[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jul 8 19:28:47 2021 +0530
+
+    add existing cust msg screen co-app id proof dedupe add login api error msg added
+
+[33mcommit a3734376a17ae1cea5933ef41f7b40ea9206c916[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Jul 6 17:05:03 2021 +0530
+
+    invalid machine count value change roi value changed
+
+[33mcommit 0d55f58cadb47622168846ea848a4bfdd9c0f29a[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Jul 6 11:23:24 2021 +0530
+
+    roi values changes in final card
+
+[33mcommit ef14e2bc89c2af8ecb9489446ec6f112a861e8b6[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Jul 5 21:09:36 2021 +0530
+
+    add meta tag src html page
+
+[33mcommit 21efce8cb69ef366b96ae3443080102736e950dc[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Jul 5 19:16:09 2021 +0530
+
+    remove existing flow and warnign
+
+[33mcommit 139a6a7ec00e3dfe78c9b1a88290c6f16824aad1[m
+Merge: 2b12477 ee8f85e
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Jul 5 18:53:00 2021 +0530
+
+    remove existing flow
+
+[33mcommit 2b12477ae7a29e01ef85c9e070c094a7c7c9c40b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Jul 5 18:29:58 2021 +0530
+
+    added meta tage inside index.html file forecloser label re-ordered blank page issues fixed recaptcha reset every time existing flow dob formate change DD/MM/YYYY
+
+[33mcommit 9d9a5cbaa99ebe76fb8344e835418375b283ff5c[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Jul 2 17:39:13 2021 +0530
+
+    co app owner name get via input and co app duplicate id proof fixed
+
+[33mcommit 7b0f5a389d94ac87fcdec1299771a42105cf98c3[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Jul 2 14:20:07 2021 +0530
+
+    ducplicate document removed
+
+[33mcommit ee8f85e3298a744c4ed3d4cdd80f7b09f58232ca[m
+Author: Gowtham <gowtham.r@infrit.com>
+Date:   Thu Jul 1 16:49:08 2021 +0000
+
+    Update Otp.tsx - Sitekey
+
+[33mcommit 6590ddbe86e649d2c84bca3fd38a6bccc7912f89[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jul 1 21:39:18 2021 +0530
+
+    comm api two hardcode prop removed customer event logger base url change
+
+[33mcommit 2ec37807f08900fdf0040c9dfb09e70b4b90fb8d[m
+Merge: 08058c4 8cc75f2
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jul 1 21:37:26 2021 +0530
+
+    Merge branch 'stagingMrg' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into stagingMrg
+
+[33mcommit 08058c44ee3d42377ac82c1bfbd5b420193a3e13[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jul 1 21:12:23 2021 +0530
+
+    comm api two hardcode prop removed customer event logger base url change
+
+[33mcommit 4a1c0f82d88f100b58e1334a1310250ee8f4b235[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jul 1 19:56:32 2021 +0530
+
+    remove existing customer flow  and existing cust coApp dob formate change
+
+[33mcommit 8a68b6901c978980abb428256a51c52e573fdd90[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jul 1 15:18:03 2021 +0530
+
+    remove console add eligibililty status variable and approveLoan_Response variable update
+
+[33mcommit 8cc75f2b36d20437dd87ed9a77c07e7c4f99d5ec[m
+Merge: 2d1793b 9d675f9
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu Jul 1 14:10:41 2021 +0530
+
+    Merge branch 'stagingMrg' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into stagingMrg
+
+[33mcommit 2d1793bbef4d11b351110fe47bb65eb88ded32f0[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu Jul 1 14:09:34 2021 +0530
+
+    check stage
+
+[33mcommit 9d675f98b92b38dc197182fe1970f4301f1c8c80[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Jun 30 20:02:39 2021 +0530
+
+    delete variable api changed co app blank screen issues fix remove console
+
+[33mcommit e3df3b188de92f01c9da7018750d5413815068fe[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed Jun 30 15:32:39 2021 +0530
+
+    new changes
+
+[33mcommit 6874403cd3a285cac127f43ee91b4e59cd3573ba[m
+Merge: 100b30d b394a5d
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed Jun 30 15:29:13 2021 +0530
+
+    Merge branch 'stagingMrg' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into stagingMrg
+
+[33mcommit 100b30df0511a01b1f3ab2331f5f9b1a7a46400b[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed Jun 30 15:28:58 2021 +0530
+
+    tenure change
+
+[33mcommit b394a5d2f8d342f4ba9ef94658a8c75fd8749d56[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Jun 30 15:27:26 2021 +0530
+
+    new flow to existing flow switch passport validation added ,reset form values and delete updated variables
+
+[33mcommit 38aaeb76a0c8881f772f2bf7e15e3b28167db5d7[m
+Merge: aefd69b e813ffd
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Jun 28 15:15:03 2021 +0530
+
+    Merge branch 'stagingMrg' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into stagingMrg
+
+[33mcommit aefd69bcd99d200c7a5cbffbf5510305bd578e46[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Jun 28 15:14:46 2021 +0530
+
+    forecloser details value only accept 2 decimal and verify business details val render figma formate
+
+[33mcommit e813ffd2bb9b30a1afaf21d7048745fd45c0b976[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon Jun 28 15:12:09 2021 +0530
+
+    loan language added
+
+[33mcommit ab119f7f6b13df943216e2bad007989f1433821d[m
+Merge: ec940a9 87df9cf
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Jun 25 19:03:21 2021 +0530
+
+    language added to document upload
+
+[33mcommit ec940a9e433bcc02f784c440c834038976850ea6[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Jun 25 18:55:13 2021 +0530
+
+    language added till document upload
+
+[33mcommit 87df9cf2dae6d71cceec8688635078d43be3e8ab[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Jun 25 18:30:13 2021 +0530
+
+    app source set dynamically existing cusotmer language string added  startedBy var removed loanApproval index condition added
+
+[33mcommit 90021d41254a6d7fd6457bf3221da1d9775e7ac8[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jun 24 14:16:06 2021 +0530
+
+    exiting customer string add udyog aadhar validation add fileTransferStage var add ,existing customer id proof image capture employee count existing val add, machine details make as editable
+
+[33mcommit 50af541796e42baef5c46039d2091feadfc7b284[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Jun 21 19:31:36 2021 +0530
+
+    existing customer string val coApp label missmatch audit log add tunure and good business practice section and
+
+[33mcommit 731e2513d8a42801ea85c6467f7e94cbfd8b3195[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Jun 18 12:34:26 2021 +0530
+
+    employee count set as zero
+
+[33mcommit 8ad4682a40005a185389a9951007188bc42312bf[m
+Merge: fe376b6 8da0952
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu Jun 17 20:06:12 2021 +0530
+
+    added tenurechange
+
+[33mcommit fe376b6c58749a390c0628e9c11864cba5907084[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu Jun 17 19:54:58 2021 +0530
+
+    tenureChange
+
+[33mcommit 8da09529633ddce8f46a37522962c33cf8ebedc5[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jun 17 19:37:01 2021 +0530
+
+    recaptch ,exiting flow issues fix,ui issues fix ,screening customer dob issues,Rejected date var add,doclist css changes
+
+[33mcommit 4c7c59fc2a674e9a1b91c3545fe0f973bd3e8574[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Jun 11 19:30:09 2021 +0530
+
+    existing customer business screening section flow change and opt ,accept loan amount section audit log data added  existing cust co app doc list label change
+
+[33mcommit ef94e481c28e019fb0bcaffe1bb9d5c692014351[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu Jun 10 18:53:02 2021 +0530
+
+    go back bug fix
+
+[33mcommit f9c717d40b316bd69da3e6a1d03269b749ade864[m
+Merge: 178f96b 5e42e1d
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu Jun 10 18:52:04 2021 +0530
+
+    Merge branch 'stagingMrg' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into stagingMrg
+
+[33mcommit 178f96b34e139eca17dfda1b074ae33298e54dff[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu Jun 10 18:51:43 2021 +0530
+
+    go back fix
+
+[33mcommit 5e42e1db68f22552f7ef30aa29d3e67458a266d7[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jun 10 18:03:39 2021 +0530
+
+    single employe count you can proceed
+
+[33mcommit a9fda15356dc709776a732e70656ed19fa18d792[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jun 10 15:47:11 2021 +0530
+
+    change the co app flow  and co app labels
+
+[33mcommit dbd8dee015fe9e280661456f5bed9f21de6f6169[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Jun 9 21:01:44 2021 +0530
+
+    if you add single co applicant you can able to condinue as well as label changes done
+
+[33mcommit 65b8a4b5f7146a9e796c1336ff48b9eeef0deabe[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Jun 8 18:48:32 2021 +0530
+
+    existing customer ui issues fix and googd business practice next button issues fix
+
+[33mcommit b871e1687829db768c686d01ed6856993065780c[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Jun 8 08:46:53 2021 +0530
+
+    loadnInitiation_profileUlr variable update and bank details css issues fix
+
+[33mcommit c8c517a28e7fe01a18c2dc3471be85446822dac9[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Jun 4 19:25:22 2021 +0530
+
+    approve loan amound sec css issues fixed and email validation and otp toast msg change
+
+[33mcommit a7336c2af8c3d3b415af597030f3e24d854ccdac[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jun 3 17:41:56 2021 +0530
+
+    chatbot src load dynamically add and blank screen issues fixed
+
+[33mcommit 79c7b13b8d16a71e9c4cae7cfcc41f3487f40b3a[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jun 3 12:22:56 2021 +0530
+
+    chatbot and enter key functionality add in list items
+
+[33mcommit c611034a9e4a60feda8cbe070052a32aea20ceb4[m
+Merge: e3f28d0 3712804
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Jun 3 12:22:21 2021 +0530
+
+    chatbot and enter key functionality add in list items
+
+[33mcommit 371280461442aaad6251027d914f0c64d6d1027b[m[33m ([m[1;32mcurrentStageChange[m[33m)[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri May 21 19:26:24 2021 +0530
+
+    remove unwanted import
+
+[33mcommit 461ba738f2c475013d07c7a89fc58d7c446b5a38[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri May 21 19:19:04 2021 +0530
+
+    audit log proc var update and assign to filed agent using pincode duplicate value add
+
+[33mcommit e3f28d01419fa27f7cbe348951415d1e0b6ae5d7[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri May 21 12:41:16 2021 +0530
+
+    reset form namess add
+
+[33mcommit 7ee7df2be49db5a5fd082b0a01612d171c43e69e[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri May 21 12:27:05 2021 +0530
+
+    reset form name add
+
+[33mcommit d0efb325397c3a75a239629448fd3b60c931d6a5[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri May 21 10:11:33 2021 +0530
+
+    auth token
+
+[33mcommit c820a631ee43ad0465714e9f1b1cdc6d465411af[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri May 21 09:48:50 2021 +0530
+
+    back button issues and try again button not there all of issues fixed
+
+[33mcommit e7f1a21e1a8651f9f296bedcf2d9e04ed0c1eaae[m
+Merge: 21d9134 5c24b0b
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed May 19 14:27:11 2021 +0530
+
+    Merge branch 'staging' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit 21d9134a42d5c88e30cd19161715344e29b69088[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed May 19 14:25:32 2021 +0530
+
+    kycVerification var added close button add in headers
+
+[33mcommit 5c24b0bfb1212ffcd8dec31793cc765a135176ed[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed May 19 14:23:17 2021 +0530
+
+    pixel screen changes
+
+[33mcommit 125f10a497adc417d49fb95acef9806324234f80[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed May 19 13:11:31 2021 +0530
+
+    kycVerification var added
+
+[33mcommit 62b16d725856e939a3c789610b59923dd34b5846[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed May 19 12:44:47 2021 +0530
+
+    eligiblity success language strings changed
+
+[33mcommit 70fabcca54cbe0c862e7c14f72a267bd8d2a1efb[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed May 19 12:04:40 2021 +0530
+
+    return key add and input validation add
+
+[33mcommit 5017e9183a2be6c241d5d7b74336ea7446160842[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed May 19 10:26:03 2021 +0530
+
+    auto complete input number filed issues for moible devices fix this
+
+[33mcommit 2eaf6caace4dbdfecae4e48fad4f41cc1abbb099[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue May 18 15:12:03 2021 +0530
+
+    google tag manager code added
+
+[33mcommit d7c99e053e1b71a7da990f23064ce33956bb18bd[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue May 18 14:50:47 2021 +0530
+
+    last update time proc var update and app status update while otp verify && main app section busi reg page and education page next btn add
+
+[33mcommit 6876ca724de367068785a8528c5c45a2f797f020[m
+Merge: c8e1065 7c0fbbb
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon May 17 13:08:09 2021 +0530
+
+    Merge branch 'staging' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit c8e10652a8b07be6c8ce1737ef436acedb25bac0[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon May 17 13:07:43 2021 +0530
+
+    add  margin-left: -3%; values slider status
+
+[33mcommit 7c0fbbb750783342dce2c3f4c7c553f8e084ce45[m
+Merge: a20ebb9 4f2b4e5
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon May 17 12:41:32 2021 +0530
+
+    new changes
+
+[33mcommit a20ebb96fc88b7581590eeac7c4b733377b1996f[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon May 17 12:39:46 2021 +0530
+
+    new changes
+
+[33mcommit 4f2b4e56eb66d0d9e19a386e649132958c28cac9[m
+Merge: 17e0d02 d01f0c5
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon May 17 11:46:09 2021 +0530
+
+    fb pixed changes add
+
+[33mcommit 47d3770f72ce7fcf9185bf91bf46f9020ea0efa2[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon May 17 11:26:39 2021 +0530
+
+    latest changes commit
+
+[33mcommit d01f0c56ed12034b352975009283f09a1c1422cc[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon May 17 11:05:19 2021 +0530
+
+    pixels added
+
+[33mcommit 17e0d02f79efdeab72734598f64c9f299aca6728[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu May 13 14:39:07 2021 +0530
+
+    udyog validation add
+
+[33mcommit 985e0a1a43d0c9b48a3ae157d4b4b6b452318f2b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu May 13 13:42:42 2021 +0530
+
+    visit me ,contanc me btn disabled
+
+[33mcommit 5858b9a9b9a14122eea2fe9c5f43992c6d87f0b1[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu May 13 12:54:51 2021 +0530
+
+    started by diff then navigate to application in already process screen
+
+[33mcommit 63ffb1baac5a25fbcb9290be36a478bae5fab20d[m[33m ([m[1;31morigin/uiAlignmentLoanApproval[m[33m)[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu May 13 12:38:34 2021 +0530
+
+    facebookPixels added
+
+[33mcommit 0c93620a2407dbfda8a0f7f990b35b369c5245a6[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu May 13 11:43:57 2021 +0530
+
+    ui changes for nominee dob name status update title final approvalcard change loan amoudn card
+
+[33mcommit 3246f89d6c1271bd6139e462665a07803ef98775[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu May 13 08:40:58 2021 +0530
+
+    add current stage based navigate and visit us and call us button add
+
+[33mcommit 3e323b7aabcad62d90aeb87844a8847499f375a0[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue May 11 16:36:59 2021 +0530
+
+    current working dir changes
+
+[33mcommit 1d29fcad74d25a82275de70cdc9bdcbbee46fbe1[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon May 10 14:47:10 2021 +0530
+
+    add missing variable
+
+[33mcommit 39408d68ca04fe3ea5a5f3852256383da619902a[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon May 10 12:54:08 2021 +0530
+
+    if mobile number exist but lastWb access screen is not there then  then direct to ack page
+
+[33mcommit e48079d742f2296439f46b1e3106c8e5650cd854[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri May 7 19:26:03 2021 +0530
+
+    screening cust api error screen add nominee aadhar validationadd chat bot data added
+
+[33mcommit 645448da0560aafb190f56bd56d2c58767bde764[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu May 6 13:03:46 2021 +0530
+
+    udyog aadhar number validation add generic error message add ending apge
+
+[33mcommit 392d60b170b58494f5cfb342dab235e8e8a87969[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed May 5 09:50:34 2021 +0530
+
+    send link to co applicant mbl and machine details other property remove compress image size
+
+[33mcommit 3772803343a99ba1a9504afb44c518fcc9589164[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Apr 30 19:56:10 2021 +0530
+
+    desktop camera access add  existing customer forcloser charges  status steps add good business proctise section  and add acknowledgement page in existing customer
+
+[33mcommit d7bf694cfa8bc473d26fd2a9067257933289b238[m
+Merge: 3cbebda bcb88d9
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Apr 28 20:39:18 2021 +0530
+
+    Merge branch 'checkLoanApproval' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit 3cbebdaebfeb7857309e303ab521265ae0d8a772[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Apr 28 20:37:14 2021 +0530
+
+    screening api payload set applicant and co app dob value and co applicant language strings add
+
+[33mcommit bcb88d93e4291a302beb336d73e3b07e39ca8ece[m[33m ([m[1;31morigin/checkLoanApproval[m[33m)[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed Apr 28 18:13:21 2021 +0530
+
+    new push
+
+[33mcommit 0708dde374ce0a82adfe387b6ccde3cf9a9ec567[m
+Merge: 4fb8cb5 0719309
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed Apr 28 13:12:09 2021 +0530
+
+    Merge branch 'staging' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into checkLoanApproval
+
+[33mcommit f23743f37d2d02678f24af5e7cd05d942eecef2a[m
+Merge: 0719309 4fb8cb5
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Apr 27 17:10:17 2021 +0530
+
+    Merge branch 'checkLoanApproval' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit 07193090d1ad931bb5caf3949da014ec6c9382fd[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Apr 27 17:09:10 2021 +0530
+
+    all service api headers set execution id and fathername and owner name missing issues fix
+
+[33mcommit 4fb8cb537d5b5aae471658bd15c623c7ce59b663[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Apr 27 14:51:55 2021 +0530
+
+    screen added
+
+[33mcommit 1029ff03d6f6a4e1eeca4fc6d8683589540f721e[m
+Merge: 62b1ea3 1056e60
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Apr 27 11:38:30 2021 +0530
+
+    Merge branch 'checkLoanApproval' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit 62b1ea3ca10ed79c0e29aaa6a6100dc47c543014[m
+Merge: 9a206f5 7de97f0
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Apr 27 11:36:05 2021 +0530
+
+    add webcame just i command this feature
+
+[33mcommit 1056e6080b28e9992b3cd1a338526cb7357df91e[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon Apr 26 18:44:25 2021 +0530
+
+    new changes
+
+[33mcommit 9a206f5f9649d7806a928760221a2807081f7d19[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Apr 26 14:22:36 2021 +0530
+
+    a8Flow-uikit install
+
+[33mcommit 7de97f0d43bf5e5084423c8df944574579d266d1[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon Apr 26 14:16:40 2021 +0530
+
+    new webcam
+
+[33mcommit 4f0afd9695d508c67da1e18a95028b5c6284f9d3[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Sun Apr 25 16:04:41 2021 +0530
+
+    property details education status order mismatch issues fix
+
+[33mcommit afc6a0ce11b43470923bdf758b7a2b236d099801[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Apr 22 18:25:44 2021 +0530
+
+    dl if condition checking
+
+[33mcommit 52d02c8023a7dca2c68d6e2b8c7cb06379e13087[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Apr 22 18:18:03 2021 +0530
+
+    kinara text to image change and uploader dl image accept back side event doesnt return anything name name upper case change user condinuesly click btn  single time otp send logic add single time otp verify logic add
+
+[33mcommit 24ef8c576ddb9a7367fdf8905960f85db98729ef[m
+Merge: 411c790 d50c21c
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Apr 21 19:09:06 2021 +0530
+
+    Merge branch 'newIncomeVerificationChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit 411c790f2a21512acb766b1530f7ef311c49526e[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Apr 21 19:08:34 2021 +0530
+
+    end app tast status screen add change loan amound card css fix property upload text spell fix language strings add
+
+[33mcommit d50c21c77e567aa6f31991de9414c96deb2563dc[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed Apr 21 18:29:49 2021 +0530
+
+    new change
+
+[33mcommit cec0771ecae56519217988c4919dc6c9bc937036[m
+Merge: e8188b1 8093688
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Apr 20 17:25:13 2021 +0530
+
+    Merge branch 'newIncomeVerificationChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit e8188b1f4a86aac6342eaca27b520157ba43a647[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Apr 20 17:23:43 2021 +0530
+
+    existing customer eligible fail logic add email empty space remove nomineeAddress minLength validation change voter id bottm labe mismatch change
+
+[33mcommit 80936882d377ecce2b900c0f4613728d3e552e53[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Apr 20 17:16:50 2021 +0530
+
+    new changes
+
+[33mcommit 5878cb719c49f064d2d871cfe352746263d2fc46[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon Apr 19 11:50:03 2021 +0530
+
+    screen added
+
+[33mcommit 21909a3614de36d98241182d7479fc916d9f3580[m
+Merge: cd57624 f73fe5e
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Sun Apr 18 18:59:59 2021 +0530
+
+    Merge branch 'staging' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into newIncomeVerificationChanges
+
+[33mcommit cd57624b702dbc7345117d48924ff5376e859a88[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Sun Apr 18 18:59:06 2021 +0530
+
+    screenchanges
+
+[33mcommit f73fe5e8b6118c144a9ffb6bba05209aee9be282[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Sat Apr 17 12:51:36 2021 +0530
+
+    login logic add label name chagne partner to director endting page status step add
+
+[33mcommit 1a18a9dea1c797700fc2e95b5a53e291231c49d5[m
+Merge: 59b332f ea8cca4
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Apr 16 17:44:04 2021 +0530
+
+    Merge branch 'staging' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into newIncomeVerificationChanges
+
+[33mcommit ea8cca4e5c4e0425513e6312c1786a136ca9ef9c[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Apr 15 21:35:17 2021 +0530
+
+    co app screeing customer process variable bug fix otp diff error msg handle
+
+[33mcommit 4f0e6263c0a982fb4eed3251f733b9e488a007b7[m
+Merge: 6cd0364 1ebbf15
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Apr 15 16:58:05 2021 +0530
+
+    Merge branch 'newIncomeVerificationChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit 6cd03643562ffcf50e5b6eaa26340854a808b910[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Apr 15 16:57:07 2021 +0530
+
+    doclist and otp douple click issues fix
+
+[33mcommit 59b332fdd926745a9b910c1d07e757efea9fdc83[m
+Merge: 1ebbf15 5bbaf15
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu Apr 15 16:56:02 2021 +0530
+
+    Merge branch 'staging' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into newIncomeVerificationChanges
+
+[33mcommit 1ebbf1524b26bd5bf2e020a9c3fb3c1178f3a183[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu Apr 15 11:50:53 2021 +0530
+
+    added otp note and check status api meassage
+
+[33mcommit 5bbaf15d11e79903a6cf27493d8d2928ef4f42a2[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Apr 13 11:09:30 2021 +0530
+
+    perdix status show diff msg and image
+
+[33mcommit 2e9baee72de68f63f36832363c3d645e383d30d0[m
+Merge: b9cfa09 a64e1bc
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Apr 9 19:05:28 2021 +0530
+
+    Merge branch 'newIncomeVerificationChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit a64e1bcb1a549dc429b3a00d92ac67f2fad802be[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Apr 9 18:40:13 2021 +0530
+
+    successtickmark
+
+[33mcommit b9cfa0984b74d16aec38c564484310a9d5d86bdc[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Apr 9 17:03:55 2021 +0530
+
+    tool tip add
+
+[33mcommit b1016614edd2f66cf766713de640c2f78cb8ffad[m
+Merge: 572b1e8 9661764
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Apr 9 17:02:55 2021 +0530
+
+    Merge branch 'newIncomeVerificationChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit 572b1e84ad3a3a356fb3fdc67fb1bc41064a6ffa[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Apr 9 17:02:44 2021 +0530
+
+    tool tip add
+
+[33mcommit 96617641c8513634f7554a8f938a64470c78b34c[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Apr 9 16:52:38 2021 +0530
+
+    tooltip machinery addded
+
+[33mcommit 1d186eb586391198351ab759d07dbdeaa654b676[m
+Merge: d10908f 2e87e75
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Apr 9 15:02:16 2021 +0530
+
+    Merge branch 'newIncomeVerificationChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit d10908f80897390de0501d5b927629385528cf46[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Apr 9 15:01:30 2021 +0530
+
+    highmark data stringyfy formate
+
+[33mcommit 907b3df11bfbb49ce3ffbe27560ea6941f65397c[m
+Merge: 2e87e75 ea6bb3b
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Apr 9 14:47:31 2021 +0530
+
+    Merge branch 'staging' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into newIncomeVerificationChanges
+
+[33mcommit 2e87e75b81dca60f64b1419cc65b56fcaf38f8f2[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Apr 9 14:46:49 2021 +0530
+
+    tooltip machinery addded
+
+[33mcommit ea6bb3b037ddecd70ddfd4d12d87c0b413fedea0[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Apr 9 14:13:23 2021 +0530
+
+    voter dl same diff img accept issues fixed
+
+[33mcommit cbe7788a9f0de0b2833310798f7846833b2eb3a4[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Apr 8 19:29:10 2021 +0530
+
+    concurrency error fixed and cors error fixed chage bot error fixed
+
+[33mcommit cc12702b23fae62bf55cedccd20f1bffddc420c7[m
+Merge: db20b4a 3f24492
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Apr 7 15:20:38 2021 +0530
+
+    Merge branch 'newIncomeVerificationChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit db20b4a4363970e75caaa81059511333a9bb6bee[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Apr 7 15:19:24 2021 +0530
+
+    duplication label remove tech Issues screen add doc list num miss fix udyog aadhar OR add
+
+[33mcommit cfa02407d54737046115c86dbf22403f2b4352c9[m
+Merge: 3f24492 b4d7421
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed Apr 7 14:54:26 2021 +0530
+
+    Merge branch 'staging' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into newIncomeVerificationChanges
+
+[33mcommit 3f24492341374993a8de3a920a27c5d86e744a89[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed Apr 7 14:53:41 2021 +0530
+
+    username added
+
+[33mcommit b4d7421d5c144475658d234c06380e6bacc4b48e[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Apr 5 19:27:08 2021 +0530
+
+    use image set mandatory while device is mobile and camera open default
+
+[33mcommit 7fbd455f029ba33b93e03a030fe9844e6a4690c5[m
+Merge: 17d21b4 e03bdc6
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Apr 5 17:55:55 2021 +0530
+
+    Merge branch 'newIncomeVerificationChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit 17d21b4b0b3ebd1877b410298fc374d8d5ac43c3[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Apr 5 17:54:20 2021 +0530
+
+    current resi addr bold label add  &co app bottom label alingment fix
+
+[33mcommit e03bdc6fa60c97d241a10ec08e5a87835e646bd4[m
+Merge: 550a823 b1defa5
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon Apr 5 15:49:41 2021 +0530
+
+    check status
+
+[33mcommit 550a823abedad85f13801fd0011b6e3b3d6d33be[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon Apr 5 15:44:43 2021 +0530
+
+    new changes
+
+[33mcommit b1defa56b7fa009eb1aa16e2a5fedb9c17455488[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Sun Apr 4 18:56:32 2021 +0530
+
+    rupee sign symbol alignment prblm fix camera access add only in mobile view perdix status add
+
+[33mcommit 8dac484b50879e05b5425285d2dbd27c9b98973b[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu Apr 1 15:48:10 2021 +0530
+
+    image picker
+
+[33mcommit 1747789e6ff8b4bfe6944832c9c5c6928b69c3ab[m
+Merge: 2a1ac72 dcb11d8
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Apr 1 11:50:51 2021 +0530
+
+    Merge branch 'newIncomeVerificationChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit 2a1ac72808ea9ce6adb0e63a06ef2cdea38d7f10[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Apr 1 11:49:46 2021 +0530
+
+    discondinue user flow
+
+[33mcommit dcb11d8c0effdcb7b8cd3a1c5563acd7a0edcf3a[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed Mar 31 17:55:38 2021 +0530
+
+    gst number pre show
+
+[33mcommit 43bf8e686d322fe2bc32b04901fcc0fd22f6b840[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed Mar 31 17:23:50 2021 +0530
+
+    handling asset details
+
+[33mcommit 219872dcd450ce5652af0b47606a68274d15a676[m
+Merge: 5c1bd2c f366234
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Mar 30 17:07:18 2021 +0530
+
+    new merged
+
+[33mcommit f366234b7ce862dd26bba92ce742ffb905d4f6d4[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Mar 30 16:59:12 2021 +0530
+
+    audit log event logg add and call us btn functionality add
+
+[33mcommit 5c1bd2c39357a8305164e195737107aa8f74fcda[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Mar 30 16:53:20 2021 +0530
+
+    sving fixes
+
+[33mcommit c77070ee308efe3795f1d47e3f93c1fbcc61ebf8[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Mar 30 15:15:29 2021 +0530
+
+    re bug fix
+
+[33mcommit a5079a9be08f2725710abee25b39e3d48ef36af6[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon Mar 29 18:21:46 2021 +0530
+
+    custom event logger
+
+[33mcommit 68e0c0685c3212cfb8040aa62ee5b8dc6f4ee207[m
+Merge: eebf7b4 f2cf0da
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon Mar 29 12:53:05 2021 +0530
+
+    Merge branch 'staging' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into newIncomeVerificationChanges
+
+[33mcommit 4a77f4bf57b45f93638f64d4fcdb770221d452c6[m
+Merge: f2cf0da eebf7b4
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Mar 29 12:02:33 2021 +0530
+
+    Merge branch 'newIncomeVerificationChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit f2cf0dae6371c16e4f3067f411eff2c4edd51bb5[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Mar 29 11:59:25 2021 +0530
+
+    ack msg doc uploader name bug fix
+
+[33mcommit eebf7b4d61363ab49604cd8a8dd9d587c66b62c3[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon Mar 29 11:23:40 2021 +0530
+
+    remve min length
+
+[33mcommit 62f3c5c9271967343b9c72d40da23c06652234bb[m
+Merge: 77e48f4 2bd25d2
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon Mar 29 10:51:51 2021 +0530
+
+    Merge branch 'staging' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into newIncomeVerificationChanges
+
+[33mcommit 2bd25d2307dc42a5e814d49db1a201a32b406afc[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Sun Mar 28 21:01:28 2021 +0530
+
+    address proof first page name and aadhar first page name and success tick mark missing bug fix
+
+[33mcommit 6822f042fd0be4fd674c518706614c02b1fdb55b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Sat Mar 27 13:50:29 2021 +0530
+
+    add custome event logger for document uploader purpose
+
+[33mcommit 77e48f4e8f4a1bad29f9e5e9f51813f44675c7dc[m
+Merge: 1d35bb4 e079f6d
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Mar 26 17:34:57 2021 +0530
+
+    merged with staging
+
+[33mcommit e079f6dcdde282b5ea61c2007b6040a6b536a9a4[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Mar 26 17:25:46 2021 +0530
+
+    bug fixing and reg num area code add
+
+[33mcommit 1d35bb4b1cca633c140a567e274fd7d3c2660cec[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Mar 26 17:03:09 2021 +0530
+
+    show screen based on currentTask
+
+[33mcommit f81c3a1ef89fd70c75640fc1414e9aa7b752017a[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Mar 26 11:12:54 2021 +0530
+
+    change spell mistake and req loan amount min-len val 4
+
+[33mcommit 6d5eaa5a673509e96bf98b9b8e10e460cc249a61[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Mar 25 19:01:02 2021 +0530
+
+    aadhar address state save full val and  if address is not coming set default val not Available
+
+[33mcommit 5e6d4e344f302222a5e1d5e3d5c43b55f9d39d89[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu Mar 25 18:22:29 2021 +0530
+
+    all process updated in employee count
+
+[33mcommit d90631a743dd838e2c1a4da79759a34172de9645[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Mar 25 12:49:09 2021 +0530
+
+    wrte separate functionality to update custome event logger
+
+[33mcommit da2ceab2ab7c365b98d2b93bb9ac16dca5653a90[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Mar 24 18:44:27 2021 +0530
+
+    businessDetails next btn enable while comm credit api calling
+
+[33mcommit e5f61d6f87ef93f1b62f3480834e7838f8f93208[m
+Merge: 231fd6e 23367f1
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Mar 24 15:57:03 2021 +0530
+
+    Merge branch 'newIncomeVerificationChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit 231fd6ede355322118b4cb0cc46af196b3053e9b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Mar 24 15:54:58 2021 +0530
+
+    remove execution id and next button enabled problm fixed
+
+[33mcommit 23367f17b55b23465df5eb2904daa10e355a3a1b[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed Mar 24 15:49:49 2021 +0530
+
+    new accept enabled
+
+[33mcommit a331202dce0f9bb81f21856b37a0104017accdc5[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Mar 24 15:11:40 2021 +0530
+
+    remove execution id and next button enabled problm fixed
+
+[33mcommit 0f06bde29f981404ae2d6041ac7f17f3e00095a3[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Mar 24 15:09:39 2021 +0530
+
+    remove execution id and next button enabled problm fixed
+
+[33mcommit a15e36a00ece52561e414dec0c84f105bff80762[m
+Merge: fa08541 036e502
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed Mar 24 12:57:51 2021 +0530
+
+    Merge branch 'staging' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into newIncomeVerificationChanges
+
+[33mcommit fa08541a5aac23f92f9d87892c72a7599a72939f[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Wed Mar 24 12:56:57 2021 +0530
+
+    newIncomeVerificationChanges
+
+[33mcommit 978f6ca651bcf3b0a9b290d410b05a013c1f294b[m
+Merge: 036e502 b176919
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Mar 24 11:53:49 2021 +0530
+
+    Merge branch 'newIncomeVerificationChanges' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit 036e502de90e8b832a7d6197c71d65e81e60e040[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Mar 24 11:51:34 2021 +0530
+
+     add execution id to service api
+
+[33mcommit b1769190939625b88dafeb1ef5acc087ede72377[m
+Merge: 5e44b52 06859ea
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Mar 23 18:38:20 2021 +0530
+
+    new changes
+
+[33mcommit 5e44b526fefc0f44def7c0e33dbbd1bb4a112a89[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Mar 23 18:05:26 2021 +0530
+
+    finbitApi integration
+
+[33mcommit dd1dd7ade8148ee89dba58c182447c5be27dd1ae[m
+Merge: 06859ea 594172a
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Mar 23 13:01:59 2021 +0530
+
+    merge confilct fixed
+
+[33mcommit 00a9a11afefcd3549d92f1fd8488bb4acfefc75f[m
+Merge: 594172a 4a8b8bd
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Mar 23 12:55:38 2021 +0530
+
+    Merge branch 'staging' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into newIncomeVerificationChanges
+
+[33mcommit 06859ea6e4c3de04dbad7e8a2532a1c3884cf58e[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Mar 23 12:55:11 2021 +0530
+
+    passport uploader faile chatbot url add
+
+[33mcommit 594172a7bec9aa52dabd094b301a57113c2ddc49[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Mar 23 12:54:39 2021 +0530
+
+    removed net banking page
+
+[33mcommit 4089de50e4704921a813cb6f9127e61e5b458a40[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Mar 23 10:02:19 2021 +0530
+
+    new income fixes
+
+[33mcommit 2b7053b15a8e5ec3c6ccf9d0465fe31afc825a7b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Mar 22 15:00:58 2021 +0530
+
+    remove business doc uploader console
+
+[33mcommit 6a121725938b989d5b59eb1c1f78ecef2629ca80[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Mar 22 10:34:11 2021 +0530
+
+    state name formate change TAMILNADU to Tamilnadu
+
+[33mcommit 3fdb60775c7de24eb62f60e18d0cc9a10e0f2445[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Mar 19 16:52:06 2021 +0530
+
+    add manually rejected to form submit
+
+[33mcommit f01625b475fec41cf484dee353b97876fd9c0e27[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Mar 19 13:07:20 2021 +0530
+
+    elibility failure remove next button
+
+[33mcommit 4a8b8bd139bc95a90fee1b637d92432d591af2e2[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Mar 19 11:51:12 2021 +0530
+
+    without coApp bug fix udyog aadhar number button enabled bug fix co app father name dob and owner name
+
+[33mcommit de9c56337530d0b59096ff08472ba5cc37a96680[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Mar 16 16:43:21 2021 +0530
+
+    if all process var update api failure case handled
+
+[33mcommit 8b81d62173a9123209f77aa33846a39133d70bd4[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Mar 12 17:54:54 2021 +0530
+
+    css broken fix md-height and success tickmark height fix
+
+[33mcommit 23ff7109a9b3f57f5438f222cca932e533b863b6[m
+Merge: e5e1074 bb5e7e6
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Mar 12 17:15:56 2021 +0530
+
+    Merge branch 'loanApproval' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into staging
+
+[33mcommit bb5e7e6d7a11505a35caf907f8617b8831f5c8b4[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Mar 12 17:11:53 2021 +0530
+
+    ui fix
+
+[33mcommit e5e1074d982f99cf72a4f75cd5000cd0dcad17ea[m
+Merge: 76cb582 43fa525
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Mar 12 15:56:18 2021 +0530
+
+    loan approval link loading problem
+
+[33mcommit 76cb582a7efb7f1ce45267f741ef6212eedd387a[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Mar 12 15:46:16 2021 +0530
+
+    error remove (udyog and mobile number)
+
+[33mcommit cb9acea56de48937149934c89c313d0bd5e8c323[m
+Merge: 43fa525 9b18206
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Mar 12 15:34:45 2021 +0530
+
+    Merge branch 'staging' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into loanApproval
+
+[33mcommit 43fa525c15fdf2e0de89eaff450b05ee4944390c[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Mar 12 15:33:36 2021 +0530
+
+    ui fix
+
+[33mcommit 6b5cfaf812adb7453717e3364a7fd246c36b7454[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Mar 12 12:26:50 2021 +0530
+
+    new changes
+
+[33mcommit a36679859bfe47a8e35bb1c3bb5cbad4ca610860[m
+Merge: 9b18206 8157ec8
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Mar 12 11:29:42 2021 +0530
+
+    Merge branch 'loanApproval' into staging
+
+[33mcommit 9b1820672cb63e8cb4ebf374e19f28b8ed163e74[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Mar 12 11:22:14 2021 +0530
+
+    flow breaking bug fix
+
+[33mcommit 315eab224ff0f2be893dccc95d3c70f1a8f37182[m
+Merge: 8157ec8 beeb925
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Mar 12 11:17:52 2021 +0530
+
+    Merge branch 'staging' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into loanApproval
+
+[33mcommit 8157ec8ef08b42dc0cfcbb5421eb47c19f26b714[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Mar 12 11:16:23 2021 +0530
+
+    url fix
+
+[33mcommit beeb925c2ff7058442cd9dd29e7875a920b97879[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Mar 11 16:39:07 2021 +0530
+
+    bug fixes dl voter passport both side diff page upload and business details section partnershep deep flow change
+
+[33mcommit b1f5c8b0dad3806ce817aebb12227a3dd62ad389[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Mar 11 11:20:21 2021 +0530
+
+    load chat bot after otp verify
+
+[33mcommit ccd10a867fc61c9d72e20c0fbc63ede497de854b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Mar 10 10:13:08 2021 +0530
+
+    add home page
+
+[33mcommit f23e543485d598607f14172d2602fd00c246b6b5[m
+Merge: 3ba1121 3fd1198
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Mar 9 18:29:17 2021 +0530
+
+    full flow merge
+
+[33mcommit 3fd11982e4659dd205e4e40ee7e1f12dbbf16962[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Mar 9 17:57:10 2021 +0530
+
+    loan approval branch pull
+
+[33mcommit a40aa54ebf72b315d95c971cd6f645fe592501e0[m
+Merge: 9fee309 df7ea1c
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Mar 9 17:53:33 2021 +0530
+
+    Merge branch 'loanApproval' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into loanApproval
+
+[33mcommit 9fee309aac67dc35e2b617b95433246fcdc2337a[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Mar 9 17:52:12 2021 +0530
+
+    remove warining
+
+[33mcommit 3ba112116f9dc996d3167d1abb17c336b69900b4[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Mar 9 17:46:42 2021 +0530
+
+    add final loan approval component
+
+[33mcommit df7ea1c5757c2bb963f334fcf534e61032ba4a6f[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Mar 9 17:41:34 2021 +0530
+
+    positive check
+
+[33mcommit e31e392784fe1fdf3142eb5f1537ad38ca3a2154[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Mar 9 12:57:09 2021 +0530
+
+    final loan card css work ongoing
+
+[33mcommit 13aa78777b323d377c4d38cae8c28007c8dd02ed[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Mar 8 19:49:25 2021 +0530
+
+    bug fix full flow
+
+[33mcommit f34b9bd71a72c7a7a9ef92c84817a4334bd8e07f[m
+Merge: 35c911e 01247c2
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Mar 8 12:06:23 2021 +0530
+
+    merge two branches staging and loanApproval
+
+[33mcommit 35c911e13fc5089fc1586a5669d74ead4da3cf22[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Mar 8 11:43:28 2021 +0530
+
+    remove console and add uploader label
+
+[33mcommit bb3ce2aaac59465cfa90ade50d2aa4e3a4c26974[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Mar 8 11:28:39 2021 +0530
+
+    uploader label
+
+[33mcommit 01247c28f8b04152a13b620f378288851dacb7ac[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon Mar 8 11:21:03 2021 +0530
+
+    p variables update
+
+[33mcommit 1bb0c98715075d77de35733d4a0dacc39e96af9c[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Fri Mar 5 18:56:11 2021 +0530
+
+    new changes upto loan approval
+
+[33mcommit b210be2e0cba72dc256dc44f982908e97f1b5d10[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Mar 5 18:41:59 2021 +0530
+
+    fix bug to udyog aadhar file
+
+[33mcommit 713fcd18613c00bc97cc3f0464784db8fc3a1fbb[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Mar 5 16:16:52 2021 +0530
+
+    screeing api update
+
+[33mcommit 44ca4b2ed57a04b8c71da7906df87f0d61feb9e7[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Mar 4 15:37:52 2021 +0530
+
+    cibil score api added
+
+[33mcommit cc7897345fce925308469b0bdbf5dd3a19aeaa47[m
+Merge: 1983a68 af8bbcc
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu Mar 4 10:47:52 2021 +0530
+
+    Merge branch 'staging' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web into loanApproval
+
+[33mcommit 1983a68c47fcfe9c6527091a6814d0ae9ddfab84[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Thu Mar 4 10:47:23 2021 +0530
+
+    changes
+
+[33mcommit af8bbccab8ad28d0c41ecb05385e9184a51061af[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Mar 4 10:45:58 2021 +0530
+
+    staging bug fix
+
+[33mcommit 49ef2e05f69ec9bc476014355070a9ed76ce4a1e[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Mar 3 16:24:45 2021 +0530
+
+    existing flow bug fix
+
+[33mcommit 6265c66657830686d60af5631a8620f3b2d07243[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Tue Mar 2 16:01:16 2021 +0530
+
+    processVariableUpdated for loanApproval accept change
+
+[33mcommit cd3b704fd695e45aab3e959379be3a6b80d6204b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Mar 2 11:41:00 2021 +0530
+
+    existing flow and dedupe api failure
+
+[33mcommit 6861ef0041cf2c2443947a8675545dfba4fae186[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Mar 1 17:05:07 2021 +0530
+
+    business eb bill and mainApp address proof images formate bug fix
+
+[33mcommit c61858dc47fa8dc5451c706c8088526569958cf6[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Mar 1 12:05:24 2021 +0530
+
+    fix bugs
+
+[33mcommit 5e732b4dc15e864bd2b9091d0a726ac0cd4f6aae[m
+Merge: d515db9 d4105ac
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Mar 1 11:18:42 2021 +0530
+
+    Merge branch 'loanApproval' into staging
+
+[33mcommit d4105ac4aab9361010b234aeeab0b147201b6f40[m
+Merge: 52262fe 597b126
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Mar 1 11:17:57 2021 +0530
+
+    Merge branch 'loanApproval' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into loanApproval
+
+[33mcommit d515db9c68a6371eab2f3e656acf1c2f19c1b51f[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Mar 1 11:16:35 2021 +0530
+
+    chat bot issues fixed
+
+[33mcommit 597b126609db072a753eb29715f0b405f2d08d13[m
+Author: maaaris <ulaganathan8838@outlook.com>
+Date:   Mon Mar 1 11:12:21 2021 +0530
+
+    without business bank Details
+
+[33mcommit 15e2a096d613a5daeaf2f4578b9b0f3bc8246fee[m
+Merge: b956497 52262fe
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Feb 26 16:08:13 2021 +0530
+
+    staging branch merge to loanApproval
+
+[33mcommit 52262fe32501000ea85d1bc69959658fd89647b3[m
+Merge: 224c78a 25163ac
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Feb 26 15:28:36 2021 +0530
+
+    loan approval branch warining removed
+
+[33mcommit b9564974bde5bde96f04f843202b5ccf70027454[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Feb 26 15:19:04 2021 +0530
+
+    add language and eligibility section custom event logger data add
+
+[33mcommit 25163acbe58b9dab8d34b43fca288af67ff504b6[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Fri Feb 26 14:59:28 2021 +0530
+
+    language strings added upto property details
+
+[33mcommit 72780125ff5e4906e92b0f3c31131579716cbd2b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Feb 25 18:47:53 2021 +0530
+
+    add language strings
+
+[33mcommit f5db34050e1d548f19ef914903931bc0053f11d1[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Thu Feb 25 18:46:07 2021 +0530
+
+    language_strings_added
+
+[33mcommit 1d239e3fbafbb9c2d5d3c8562beda9e40e6dfd79[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Feb 25 12:30:10 2021 +0530
+
+    remove custome event logger and homepage
+
+[33mcommit f3d2aa6d3e51374b7f123fda71e599e098863200[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Feb 24 18:36:35 2021 +0530
+
+    local changes add
+
+[33mcommit 45da3e99605a1e76ae319815a9e7eec19ed5a584[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Wed Feb 24 18:24:13 2021 +0530
+
+    loan sanction details filled from completed proccess instance id
+
+[33mcommit 224c78a077ba0df0e2d14de2bebbc2bc1e98a549[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Feb 24 13:57:01 2021 +0530
+
+    loan approval branch not render webpage
+
+[33mcommit 3657c892c7f06b161bdf2575387e50c3f5b1ac76[m
+Merge: 37cad91 b80f97b
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Feb 23 10:12:52 2021 +0530
+
+    loan approval
+
+[33mcommit f3e9d077431dff90cd800ad12387bf48cad25e18[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Mon Feb 22 17:19:11 2021 +0530
+
+    machine details bug fix
+
+[33mcommit b80f97b3e2bcbaaa9a1b47116d5e26100f04e15a[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Mon Feb 22 11:37:25 2021 +0530
+
+    warning push
+
+[33mcommit 37cad9159dd49d629a24426e525862e99fa32c07[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Feb 22 11:26:29 2021 +0530
+
+    existing customer flow complete till business details
+
+[33mcommit 51fea0a960c8617929d15e91284c07b624c50c89[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Mon Feb 22 11:25:17 2021 +0530
+
+    new comit for loan approval
+
+[33mcommit 08c3e056049fc495fe17165bbf90199a69496ff7[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Thu Feb 18 17:42:14 2021 +0530
+
+    loan approval done upto nominee details
+
+[33mcommit d861dad960d714ee43fbaaf4cc21410dec4ff609[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Feb 12 18:27:22 2021 +0530
+
+    till existing flow main applicant aadhar card
+
+[33mcommit 038ad07c63462dda13d13775d9ca83d0126f8caf[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Fri Feb 12 18:07:04 2021 +0530
+
+    loan approval screen completed
+
+[33mcommit f27b0fc2f2b959cde12f311f0f5aacd19c1ed1af[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Feb 12 11:01:18 2021 +0530
+
+    existing flow
+
+[33mcommit 0a3ae17e5b9c918c268bf5e99437cbecb00c1b35[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Thu Feb 11 18:48:21 2021 +0530
+
+    completed upto nominee loan approval
+
+[33mcommit fc364baab5d11decdaccee96b46edcd647d3f9ee[m
+Merge: 03bf4c9 ffcf84a
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Thu Feb 11 14:12:42 2021 +0530
+
+    started upto loanApproval
+
+[33mcommit ee56b2a7be1ed9a64027ac5c6309e35c6d0e3637[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Feb 10 23:40:24 2021 +0530
+
+    md height and existing customer flow
+
+[33mcommit ffcf84a8a56abf0ac974124302339be258f81609[m
+Merge: d7d5c3c 01de6ba
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Tue Feb 9 15:54:58 2021 +0530
+
+    merged with dharma
+
+[33mcommit 01de6baa08ea068f78b12ac5e7065ebd2c8bc6f1[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Feb 9 15:14:44 2021 +0530
+
+    statging brach changes push its includes css changes
+
+[33mcommit d7d5c3c6b4b468e61b084a78fe3e90ad66374006[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Tue Feb 9 15:05:59 2021 +0530
+
+    mobile responsive done
+
+[33mcommit deb1c5fe95d124f1562e69c50dc114687351d849[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Feb 9 11:27:32 2021 +0530
+
+    document container css height set max-height
+
+[33mcommit 133a5740a747cd90ad3ab9b4b42c037ab9dacfe6[m
+Merge: 37eeb32 f46085b
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Feb 9 10:04:35 2021 +0530
+
+    fix existing bug and spoke name mismatch
+
+[33mcommit f46085ba9d6630808b0b57eb6273eb9da3de1e4e[m[33m ([m[1;31morigin/machineAndPropertyFixes[m[33m)[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Mon Feb 8 12:48:27 2021 +0530
+
+    changes comit upload gst
+
+[33mcommit 222c8653a91ff3f8e7e154c95b094d339ea58739[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Mon Feb 8 12:27:00 2021 +0530
+
+    done with incomeVerification
+
+[33mcommit 37eeb325984b885cfda3823ec8d922c77cb566e0[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Sun Feb 7 08:30:58 2021 +0530
+
+    remove commanda
+
+[33mcommit 853268eb6a715325d77d22fb566ec060e922f6b7[m
+Merge: 3ff4a3c 2d18fd4
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Sun Feb 7 08:16:49 2021 +0530
+
+    Merge branch 'machineAndPropertyFixes' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into machineAndPropertyFixes
+
+[33mcommit 2d18fd44a41d6a40a2b9cf09c831d551454c9b11[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Fri Feb 5 15:48:29 2021 +0530
+
+    new code till employeeCount
+
+[33mcommit 1735bf3a5ea3342e8ea13f5d4b5b2b7a06379057[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Fri Feb 5 00:53:51 2021 +0530
+
+    machineDetailsGoBackFixed
+
+[33mcommit 3ff4a3c1ca306f31ed680b3088b0978268fe9b4a[m
+Merge: a2cf485 39c8aec
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Feb 4 16:21:57 2021 +0530
+
+    Merge branch 'fullFlowMerge' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into fullFlowMerge
+
+[33mcommit 39c8aec4510eaa5671638d6c2c284031350fa305[m[33m ([m[1;31morigin/fullFlowMerge[m[33m)[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Thu Feb 4 16:20:23 2021 +0530
+
+    updated kinara
+
+[33mcommit a2cf48511fd1c4892a32b839267bfe404c76a5fe[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Feb 4 16:18:54 2021 +0530
+
+    doc veriyf resp proc var update
+
+[33mcommit 8f139ba6319a1400fd2a01ef479e1d6692f52c62[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Feb 4 14:53:19 2021 +0530
+
+    add serlock api screen
+
+[33mcommit c18e1a87c79b65bbce11f86df07c235be8b2cef2[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Feb 3 10:26:28 2021 +0530
+
+    loan amd  and other money related input fields show indian rupees formate
+
+[33mcommit e1f1799dda0424443ca95123b754adac79bde1a6[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Tue Feb 2 18:04:35 2021 +0530
+
+    bug fixes bankDetails
+
+[33mcommit 1988d02c0c9be4350717cf602c9c11d058a6355b[m
+Merge: b73319d b929fdd
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Feb 2 13:32:50 2021 +0530
+
+    full flow
+
+[33mcommit b73319de36a154e29edf41533abfe6952394030d[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Feb 1 17:25:39 2021 +0530
+
+    business details complete
+
+[33mcommit b929fdd5b7a2a0232511abbb4a6b96811a7d2118[m[33m ([m[1;31morigin/incomeVerification[m[33m)[m
+Merge: a22c37c bdc7d53
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Mon Feb 1 16:34:32 2021 +0530
+
+    completed machine details with some bugs
+
+[33mcommit a22c37c508beb7a89db2ba1293e36332e3abf540[m
+Author: m_a_r_i_s <marisulaganathan@autonom8.com>
+Date:   Thu Jan 28 15:49:30 2021 +0530
+
+    completed income screens
+
+[33mcommit bdc7d532129dce547e76faefd8dbf6e88bf278e6[m[33m ([m[1;31morigin/stagingBranch[m[33m)[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Jan 25 10:22:06 2021 +0530
+
+    business Details complete
+
+[33mcommit a4b89e925fd5b2caf12d5d8284ea61aab4f9ecfe[m
+Author: maaaris <Ulaganathan8838@outlook.com>
+Date:   Sat Jan 23 14:37:40 2021 +0530
+
+    income verification machinery details done
+
+[33mcommit 84fd173e5fd89e6707bb63eb7bbdaf659054bff0[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Jan 20 12:51:25 2021 +0530
+
+    business details
+
+[33mcommit 03bf4c91b6f297c5ab0abb9004f449191bb8db15[m
+Author: maaaris <Ulaganathan8838@outlook.com>
+Date:   Mon Jan 18 17:43:26 2021 +0530
+
+    approved loan details and change loan amount screen done
+
+[33mcommit 89410cf522169e473aba69436de939c2d2cf0a86[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Jan 18 14:53:25 2021 +0530
+
+    add chat bot
+
+[33mcommit 9819170ea20187969bc538ecbab79dd6dd9614df[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Jan 15 18:22:39 2021 +0530
+
+    business details component work start it  businessAddress getting component work going on
+
+[33mcommit cea1e8487e0ee12631735d6d525adbec45e847e6[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Jan 15 13:01:11 2021 +0530
+
+    merge master branch dynamic names remove issues there
+
+[33mcommit 6ec6d29b6373afbf3965fa10c4071a8684f8adb3[m
+Merge: abd775b 519b78b
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Jan 15 12:26:15 2021 +0530
+
+    merger master success
+
+[33mcommit abd775b680ffce71716d3a9ae0964b999e12a3e1[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Jan 15 11:59:06 2021 +0530
+
+    merger master branch
+
+[33mcommit 519b78b3ac1a87bf073b1bf13c1ce5e58a16f8e3[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Jan 15 10:53:54 2021 +0530
+
+    field agent assign issues while eligile failure case
+
+[33mcommit 09c459a86dff92f24f83f36a29dd1e517c281d6a[m
+Author: maaaris <Ulaganathan8838@outlook.com>
+Date:   Wed Jan 13 19:09:19 2021 +0530
+
+    loan-approval page 268 done
+
+[33mcommit 9b80a58d51c3e1299dd995e04c51d74b072e3e8e[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Jan 13 12:39:58 2021 +0530
+
+    business component work start
+
+[33mcommit 4c8921408917f4aac48f101b6552260b9bd8a092[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Jan 12 18:44:15 2021 +0530
+
+    statging working branch
+
+[33mcommit adb746a2fbeca553505637d8a9369f738a016351[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Jan 12 16:41:49 2021 +0530
+
+    each slid add spinner and query string issued fixed
+
+[33mcommit 5035aee8e1f49dc3fd6732744558daa7539edae4[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Jan 12 16:28:17 2021 +0530
+
+    each slid add spinner and query string issued fixed
+
+[33mcommit 75fe485e4ed8b59362fce845a74f3a235b61b9b2[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Jan 12 15:32:43 2021 +0530
+
+    local working dir dynamic names for main app and co app and nex btn hide of elgilibiltu
+
+[33mcommit 98fde8e89b9389dda4ca3b19d017438dbc568241[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Jan 11 11:05:42 2021 +0530
+
+    local working
+
+[33mcommit 56512f2fd92bdfe7f7733f8f37b18f7da2fdee83[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Jan 6 17:43:14 2021 +0530
+
+    last access page
+
+[33mcommit 35c54c095ad439df4770d73aa3ba722676d11504[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Jan 6 16:48:02 2021 +0530
+
+    working branch
+
+[33mcommit 85ec604f07bc92efd934fe8991a720760fc7f070[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Jan 6 16:14:57 2021 +0530
+
+    querry language accept cap and small
+
+[33mcommit 009539ec0275fa8ce9070942151076951dbe778d[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Jan 6 14:50:28 2021 +0530
+
+    main applicant changes
+
+[33mcommit 5e3132f84a52e932148ed86ddac452de24f42c20[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Jan 5 11:52:06 2021 +0530
+
+    eligible check only deploy
+
+[33mcommit 07ce27fb68ec1389ff91aeec00c105f97f3386ca[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Jan 5 11:00:07 2021 +0530
+
+    thank page redirect based on querrry string
+
+[33mcommit 244941c16d32f020e513560355880349140a9f4b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Jan 4 22:18:05 2021 +0530
+
+    working branch
+
+[33mcommit e7f53a9106e42980332040c5684a8e9316733a8d[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Dec 29 10:42:23 2020 +0530
+
+    remve console from master branch
+
+[33mcommit d97d0485a37e694c24c46890387b32ef760972b6[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Dec 28 20:43:24 2020 +0530
+
+    remove home page from package.json file
+
+[33mcommit bd5a59a28880b12c372016b74269c6c791ca3422[m
+Merge: 0df975e 1ed3e13
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Dec 28 20:42:15 2020 +0530
+
+    Merge branch 'localWorking' into master
+
+[33mcommit 0df975e1219c9a4aa6002b661c3724e1f4f05350[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Dec 28 20:42:09 2020 +0530
+
+    debug
+
+[33mcommit 1ed3e13dc935ae48d7ea8615d21455d21908092f[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Dec 28 20:39:56 2020 +0530
+
+    debuglog
+
+[33mcommit fadf0193d9575598c38f29b1ba2a0170442ee8e0[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Dec 28 20:38:31 2020 +0530
+
+    production move
+
+[33mcommit 82471f446b53e5dc6f67a4786be195a58dbb51c6[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Dec 28 11:28:43 2020 +0530
+
+    add exit button center
+
+[33mcommit b12768dc0b8160be711f30007b9991a74610967d[m
+Merge: 51bafbf 004e121
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Dec 28 11:12:01 2020 +0530
+
+    Merge branch 'firstBranch' into localWorking
+
+[33mcommit 51bafbff888ab62c3ea27779d4e758bf612c1738[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Dec 28 11:11:54 2020 +0530
+
+    debug log
+
+[33mcommit 004e1216d5680cab82cb71d2c31060ceabe6e8d5[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Dec 28 11:10:35 2020 +0530
+
+    remove language changes
+
+[33mcommit 0049c49c20397c88f629f5ff1d7bd106131413e7[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Sat Dec 26 17:46:39 2020 +0530
+
+    local testing
+
+[33mcommit 81ea3a31aaf34c9e0517084218277b43cef0b67e[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 24 20:27:50 2020 +0530
+
+    local works
+
+[33mcommit 019ed06baa4f89381ce78d72cae0b356b845a634[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Dec 15 12:14:41 2020 +0530
+
+    full resolution
+
+[33mcommit 84454fa0e3fdd44d827b2909b3e7b361c007e731[m
+Merge: 46528f2 2bf5b7f
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Dec 14 15:47:12 2020 +0530
+
+    Merge branch 'firstBranch' into master
+
+[33mcommit 46528f21dce528ca051258679ee3f36b8aabb433[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Dec 14 15:43:14 2020 +0530
+
+    debug log
+
+[33mcommit 2bf5b7f1057e4c2bf2c9e534c32cc7fc5e97459b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Dec 14 15:40:59 2020 +0530
+
+    scroll bar failed existing customer issues fix
+
+[33mcommit 6c951d35969bb4bf6d314e75abb6f3f757650de6[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Dec 14 15:28:16 2020 +0530
+
+    delete debug log
+
+[33mcommit aa66415f2b24601cfeee5ecf70d50feccf953167[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 10 12:42:13 2020 +0530
+
+    local storage clear for new instance
+
+[33mcommit fee2194b28b3c9cfe2a722e8a83bf726c4897323[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 10 09:39:11 2020 +0530
+
+    otp issues ios device
+
+[33mcommit 8dbedf86f17b59f68dda4acd34f2d60632aa3253[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Dec 9 20:27:29 2020 +0530
+
+    vintage button css broken issues ios
+
+[33mcommit c9520ae7b899ffca0fde8661196ca7fdd6796d61[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Dec 9 12:49:12 2020 +0530
+
+    ui lagging issues
+
+[33mcommit 6867b139e092f8c751fe88efaeded9b6b8ca39ab[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Dec 9 11:00:46 2020 +0530
+
+    safari css broken issues
+
+[33mcommit 36ffda8486059481e2ae97fcf41ed1c324d7cf57[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Dec 9 10:26:30 2020 +0530
+
+    enable thank you page
+
+[33mcommit 51be340df8c44c37bdd755e16cc3d9e27ad7fded[m
+Merge: fdf024b 30b9d37
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Dec 9 10:25:11 2020 +0530
+
+    Merge branch 'firstBranch' into master
+
+[33mcommit fdf024b18bac54414f938548228fe1146bd73cac[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Dec 9 10:25:05 2020 +0530
+
+    hide language and comp
+
+[33mcommit 30b9d376595fe556b77012b18aa9c24f4e5f853b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Dec 9 10:21:08 2020 +0530
+
+    main applicant lagnuage stng add
+
+[33mcommit 2f64e67433c62a0bf3f7a124d02d48f9fbd06509[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Dec 8 10:37:10 2020 +0530
+
+    change branch
+
+[33mcommit ba8183597df3d0832013c407bd4f4d5d6d17cc78[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Dec 4 21:21:08 2020 +0530
+
+    add eligible_status var
+
+[33mcommit 4ca6f56de6c178e0241f7ca59800e574da030916[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Dec 4 19:39:18 2020 +0530
+
+    remove conditions
+
+[33mcommit 5eec294ec21c4fc132ac8a5221742e7b177462e5[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Dec 4 19:21:10 2020 +0530
+
+    uncommant a8 dedupe
+
+[33mcommit 9aca00a6e17a86d5e0a83526475528086a72f6d0[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Dec 4 19:05:55 2020 +0530
+
+    campaign and applicationsource
+
+[33mcommit 096a8e96e29df4f3772931f9682d693195a8cb91[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Dec 4 13:58:27 2020 +0530
+
+    add inProcess component
+
+[33mcommit 48638d084f8781efa118a95ddc051d0f6f214cd4[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Dec 4 13:56:25 2020 +0530
+
+    staging build
+
+[33mcommit 6086613e204a5e80d70f0bb3f977a1982d515cf3[m
+Author: Naveenkumar S <nrnaveen@outlook.in>
+Date:   Fri Dec 4 11:03:25 2020 +0530
+
+    Base Url Changes
+
+[33mcommit 163f8206f8c317d68ff180165f12eaaf4db024ce[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Dec 4 09:31:36 2020 +0530
+
+    dev server
+
+[33mcommit 023d2e7d3897b80527a39f8a53b80f18eff592e7[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Dec 4 08:54:17 2020 +0530
+
+    remove base url
+
+[33mcommit d3efacdb14d7e82fb7a2178eb99585eb69d822a1[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Dec 4 08:23:39 2020 +0530
+
+    add thaks you screen
+
+[33mcommit 91a1174c1fc01b77f4aa99957d5ab32c47d2635e[m
+Merge: c7a01e8 902d2c1
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 3 19:24:58 2020 +0530
+
+    latest code
+
+[33mcommit 902d2c1c46c428d984cefa4e3137de808ecaf045[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 3 19:21:31 2020 +0530
+
+    add redirect page
+
+[33mcommit c7a01e84ed5ee16cdbd231ed8db3f08bacd0f487[m
+Merge: 538e8c3 62daf90
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 3 13:50:52 2020 +0530
+
+    Merge branch 'master' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into master
+
+[33mcommit 538e8c36cc9c7fdd1d68427293430e7f710f8965[m
+Merge: 10d39c0 ac7baa3
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 3 13:48:07 2020 +0530
+
+    Merge branch 'firstBranch' into master
+
+[33mcommit ac7baa33f0cb19874e5c2f43fb2d3317df62bcd9[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Dec 3 13:47:14 2020 +0530
+
+    dedupe enabled
+
+[33mcommit 62daf90145642588c05f32aa395ad113a0e25725[m
+Author: Naveenkumar S <nrnaveen@outlook.in>
+Date:   Wed Dec 2 10:46:03 2020 +0530
+
+    URL Changes
+
+[33mcommit 10d39c0cec1ee2c853ec225e6aa068203e365608[m
+Merge: adc97ed f4713e9
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Dec 1 18:03:28 2020 +0530
+
+    Merge branch 'firstBranch' into master
+
+[33mcommit f4713e9e1f5ea86423ec7f400d59b1e05d58f157[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Dec 1 18:02:32 2020 +0530
+
+    add msg
+
+[33mcommit adc97ed3c5337f4f98efbd57970da75d56b38ae5[m
+Merge: a6b9fe4 f29224b
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Dec 1 12:01:54 2020 +0530
+
+    Merge branch 'firstBranch' into master
+
+[33mcommit a6b9fe449171d4e59a98d99b8145eede071315b7[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Dec 1 12:01:31 2020 +0530
+
+    .evn change
+
+[33mcommit 1b8ae7acf67dc445cbd2bf4a2f65eea2ff82601d[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Dec 1 11:56:52 2020 +0530
+
+    debug.log
+
+[33mcommit f29224bdb2c23058fa5b7acdc6a0015f5eafc9a7[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Dec 1 11:55:35 2020 +0530
+
+    staging
+
+[33mcommit a8b1cebae95c3e3834288840d93c2fee4b1ceb4e[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Nov 30 18:05:29 2020 +0530
+
+    add prod url
+
+[33mcommit ca963f77661d0533697fc2e6584330aa08264f31[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Nov 30 17:12:49 2020 +0530
+
+    add dedupe
+
+[33mcommit 77f2535b675a88131585c47db94d79a8a837bd8b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Nov 27 21:48:21 2020 +0530
+
+    emp_verify process var name
+
+[33mcommit c69d1f4072054158c1f12b9cdeb6edf4bf220450[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Nov 27 13:33:56 2020 +0530
+
+    update campain and customer mobileNum
+
+[33mcommit b8e70d7f685a3d58c11cc009e38ae0ad418b321c[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Nov 26 17:12:42 2020 +0530
+
+    minor change
+
+[33mcommit da678785ea42b1f0eddae0417d8d8b49bec4c899[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Nov 26 15:28:44 2020 +0530
+
+    warning
+
+[33mcommit 2dfbc721bc8519ee102bb31ed2bac2b624b55335[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Nov 26 15:17:32 2020 +0530
+
+    debug.log
+
+[33mcommit 7e45bc7284ef4b9d35cfb30e3d0269b858ac41f0[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Thu Nov 26 15:17:03 2020 +0530
+
+    add responsive and queryString
+
+[33mcommit d1b8a3571f2ae6b50ffaddb6008bf3011c35a9a1[m
+Merge: 0092cd5 19e4d56
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Nov 25 11:19:25 2020 +0530
+
+    Merge branch 'master' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into master
+
+[33mcommit 0092cd59a5711cee35256dc63d87724447a31ee4[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Nov 25 11:18:47 2020 +0530
+
+    location val missing fix
+
+[33mcommit 19e4d5698d4d16f0d8d80cda8c443546372d89f9[m
+Author: Jagadish G <jagadish.g@outlook.com>
+Date:   Wed Nov 25 05:01:17 2020 +0000
+
+    Update .gitlab-ci.yml
+
+[33mcommit 18286ae23855f7327e55960dd7731247070526ee[m
+Merge: de8bde0 fb72143
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Nov 25 10:27:12 2020 +0530
+
+    Merge branch 'master' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into master
+
+[33mcommit de8bde0c0062bfb745c5d059e401173dab261433[m
+Merge: 03c7d1d 1f873d6
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Nov 25 10:25:03 2020 +0530
+
+    master branch commit
+
+[33mcommit 1f873d667724ef94d0d58bbd4f228d2795e44448[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Wed Nov 25 10:19:13 2020 +0530
+
+    give eligible sec to cust
+
+[33mcommit fb72143bce675265e4d7d1ecc9b7a9d1682582e7[m
+Author: Jagadish G <jagadish.g@outlook.com>
+Date:   Tue Nov 24 18:30:41 2020 +0530
+
+    Updated ci/cd stage name
+
+[33mcommit b5536c767c5b8522cf2c5059ba1b6d814aa13dfa[m[33m ([m[1;33mtag: v0.1.0[m[33m)[m
+Author: Jagadish G <jagadish.g@outlook.com>
+Date:   Tue Nov 24 18:29:55 2020 +0530
+
+    Added ci/cd
+
+[33mcommit 5cd6c56cacf29919029f069c8f01524bc6339f75[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 24 17:11:59 2020 +0530
+
+    header changes
+
+[33mcommit 03c7d1dc2529258f77f59ddca5e3c897dcf07f9e[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 24 16:26:40 2020 +0530
+
+    header component add contactUs
+
+[33mcommit fac2ebca6545ba8b9e8070bb0f9b73158ccde677[m
+Merge: 60d03d5 33da35a
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 24 16:24:02 2020 +0530
+
+    header component add cotactus
+
+[33mcommit 60d03d5f1cee4cbc8a34bdc804977ddc38172092[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 24 16:18:41 2020 +0530
+
+    debug log
+
+[33mcommit 33da35aefb3e95a9aaf59bd52cb04625f3541223[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 24 16:03:41 2020 +0530
+
+    eligibility check
+
+[33mcommit ce736a33f5276b5717fe29937997a6d0cf53f06e[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 24 16:00:25 2020 +0530
+
+    eligibility check
+
+[33mcommit 5444bcead0a3333683e4450b0c81ba885360a382[m
+Merge: 1dfb927 4c4d22d
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 17 09:41:57 2020 +0530
+
+    status slider changes
+
+[33mcommit 1dfb92764b102439e287a6a0f4045ba3569b943d[m
+Merge: 050d34f 84adaef
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 17 09:35:40 2020 +0530
+
+    Merge branch 'firstBranch' into master
+
+[33mcommit 050d34f3c976bfe8e5be67f906f33641ee71b4fd[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 17 09:35:28 2020 +0530
+
+    debug log
+
+[33mcommit 84adaefae746758d7ed8b9a6c1dfdb157d5c7278[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 17 09:28:18 2020 +0530
+
+    main applicant first commit
+
+[33mcommit 4c4d22da442b97bf3efd444882250f0a34166755[m
+Author: Naveenkumar S <nrnaveen@outlook.in>
+Date:   Fri Nov 13 16:18:48 2020 +0530
+
+    Build Image path
+
+[33mcommit cae391e2b6070458492ce05d617c2bc682f80aaa[m
+Author: Naveenkumar S <nrnaveen@outlook.in>
+Date:   Fri Nov 13 15:53:34 2020 +0530
+
+    Font Path Changes
+
+[33mcommit e3ee750ef29b203dc1ea5cef1bd1213ce9921fdf[m
+Author: Naveenkumar S <nrnaveen@outlook.in>
+Date:   Fri Nov 13 15:52:28 2020 +0530
+
+    Font Path Change
+
+[33mcommit 48b0e6e932bbe2bd751ae92dc0e374d770208be7[m
+Merge: 4a28895 4229847
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Nov 13 15:41:39 2020 +0530
+
+    hash route add
+
+[33mcommit 42298472f3db189edc3a38ef4d001d2de60c28ee[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Nov 13 15:36:06 2020 +0530
+
+    hash route add
+
+[33mcommit 4a288959d7f6ae6198c8d1c3b07712986db4af1a[m
+Merge: 9fb0a4c b3bd32c
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 10 23:28:28 2020 +0530
+
+    Merge branch 'firstBranch' into master
+
+[33mcommit b3bd32c1f4cc8f84ccd185d865a6ce087f95a13b[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 10 23:27:31 2020 +0530
+
+    status bar tick mark changes
+
+[33mcommit 9fb0a4c6ad4adea4f082c6c821441efc3d55c8d7[m
+Merge: 346643a 0274e2f
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 10 19:19:46 2020 +0530
+
+    missimg pincode
+
+[33mcommit 346643a779e34797d64a98387173142e263f952e[m
+Merge: e1a7311 6d04d9c
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 10 17:59:19 2020 +0530
+
+    missing business name and pincode
+
+[33mcommit 0274e2f7ebfce7cf3a05fb9fe61c233545fe773b[m
+Merge: 8581438 e1a7311
+Author: Naveenkumar S <nrnaveen@outlook.in>
+Date:   Tue Nov 10 17:20:25 2020 +0530
+
+    Merge branch 'master' of https://gitlab.com/a8-megtag/a8flow-apps/kinara-custom-web
+    
+    # Conflicts:
+    #       src/component/Helper/header/Header.tsx
+
+[33mcommit 858143842eb1edb10bae0a105d464d53f963d2c8[m
+Author: Naveenkumar S <nrnaveen@outlook.in>
+Date:   Tue Nov 10 17:19:20 2020 +0530
+
+    image changes
+
+[33mcommit e1a7311848a927991bb12c5ad7a151d5575c8218[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 10 16:53:11 2020 +0530
+
+    phone icon
+
+[33mcommit 86c12c87bb7e7217241b170784f24c2d322f8e74[m
+Merge: b4231e4 e96ff86
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 10 16:46:46 2020 +0530
+
+    Merge branch 'master' of gitlab.com:a8-megtag/a8flow-apps/kinara-custom-web into master
+
+[33mcommit b4231e467c0bed33d0d6bdceef34550f21f23c21[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 10 16:45:53 2020 +0530
+
+    public folder add images
+
+[33mcommit 6d04d9c6e17839de6e912124690de8a9c7390439[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 10 16:35:03 2020 +0530
+
+    images add public folder
+
+[33mcommit 0a487b95ccd5f47da9d4115794c4849d4fab9ba8[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Tue Nov 10 15:57:58 2020 +0530
+
+    move  images inside bulic file
+
+[33mcommit e96ff86050adffe32ebdcc9fd8084a06909a439e[m
+Author: Naveenkumar S <nrnaveen@outlook.in>
+Date:   Tue Nov 10 15:14:52 2020 +0530
+
+    URL Changes
+
+[33mcommit 2930841812ded0cc450ea3189219e6665899e5b7[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Nov 9 17:46:25 2020 +0530
+
+    remove warning
+
+[33mcommit 1e646f2beaf5ec29b1527fc79af30de5b8e5f460[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Mon Nov 9 14:26:56 2020 +0530
+
+    process variable add
+
+[33mcommit 9a245c8409d1dd75f72bbe161002995411a4a3ab[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Nov 6 17:21:32 2020 +0530
+
+    stateus bar update
+
+[33mcommit 096f574ce103888619bef6255de36f82aadc7211[m
+Author: Dharmadurai Muthusamy <dharmadurai@autonom8.com>
+Date:   Fri Nov 6 15:33:14 2020 +0530
+
+    integrate redux-persistor
+
+[33mcommit 947450afb546d4724e9dbe7a259589c76b92166d[m
+Author: unknown <dharmadurai@autonom8.com>
+Date:   Fri Nov 6 11:53:05 2020 +0530
+
+    Initial commit
+
+[33mcommit 0cf9269e8aa54991f9541cd9f07612159d55d6a2[m
+Author: unknown <dharmadurai@autonom8.com>
+Date:   Fri Nov 6 11:46:30 2020 +0530
+
+    Initial commit

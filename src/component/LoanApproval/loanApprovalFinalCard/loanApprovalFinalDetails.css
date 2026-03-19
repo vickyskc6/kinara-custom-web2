@@ -1,0 +1,98 @@
+.loanApprovalFinalContainer {
+  width: 288px;
+  height: 450px;
+  margin: auto;
+  margin-top: 30px;
+  border-radius: 18px;
+}
+.finalApproval_header {
+  height: 119px;
+  border-radius: 18px 18px 0 0;
+  background-color: var(--green-color);
+  color: #ffffff;
+ 
+}
+.finalApproval_body,.finalApproval_header,.footerOne,
+.footerTwo{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.finalApproval_body {
+  background-color: white;
+  height: 331px;
+  color: var(--dark-text);
+  border-radius:0 0 18px 18px;
+
+}
+.finalApproval_Footer {
+  display: flex;
+  height: 120px;
+  color: var(--bg-dark);
+  border-radius:0 0 18px 18px;
+}
+.footerOne,
+.footerTwo {
+  width: 143px;
+  
+}
+.footerOne,.bodyCntr:first-child {
+  border-radius: 0 0 0 18px;
+  /* background-color: var(--green-color); */
+}
+.footerTwo ,.bodyCntr:nth-child(2){
+  /* background-color: var(--bg-dark); */
+  border-radius: 0 0 18px 0;
+}
+.finalApproval_Emi{
+    font-size: 42px;
+}
+.finalApp_emiText{
+    font-size: 21px;
+    text-align: center;
+}
+.final_loanAmount{
+    font-size: 36px;
+    font-weight: 800;
+}
+.finalLoanAmtBodytxt{
+  display: flex;
+  justify-content: space-around;
+  color: var(--bg-dark);
+  flex: 80% 1;
+  width: 302px;
+  
+  /* width: 302px; */
+  /* margin-left: 26px; */
+  /* line-height: normal; */
+}
+.finalAppBodyValNum{
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 2px;
+  text-align: center;
+
+}.finalAppBodyValText-{
+  font-size: 14px;
+  margin: 0;
+}
+.finalAppBodyValText-Tamil{
+  font-size: 10px;
+  margin: 0;
+}
+.footerMonthValStart,.footerMonthValEnd{
+  font-size: 24px;
+  line-height: 30px;
+  text-align: center;
+}
+.footerMonthValEnd{width: 100px;}
+.footerMonthValStart>p{
+  margin: 0%;
+  padding: 0;
+  height: 31%;
+}
+.bodyCntr{
+  flex:50%;
+  text-align:center;
+}

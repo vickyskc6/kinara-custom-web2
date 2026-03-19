@@ -1,0 +1,62 @@
+.welcom_wraper {
+    margin-bottom: 10px;
+}
+
+.Change_loan_form {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    margin-top: 3%;
+}
+
+.header-text {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: normal;
+    font-size: 21px;
+    line-height: 29px;
+    color: #484848;
+}
+
+.note_text {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: normal;
+    font-size: 15px;
+    line-height: 20px;
+    color: #484848;
+}
+
+.head-text {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: bold;
+    font-size: 21px;
+    line-height: 29px;
+    color: #484848;
+}
+
+.rupee_symbol {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: 800;
+    font-size: 30px;
+    line-height: 30px;
+    color: #484848;
+}
+
+._note {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: 800;
+    font-size: 17px;
+    line-height: 30px;
+    color: #484848;
+}
+
+.dropDownChangeLoan{margin-left: -20%;}
+
+@media only screen and (max-width: 380px) {
+    
+    .dropDownChangeLoan{margin-left: -8%;}
+}

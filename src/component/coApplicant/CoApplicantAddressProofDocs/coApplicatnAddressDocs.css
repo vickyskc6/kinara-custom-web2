@@ -1,0 +1,12 @@
+.addressProof_docs_label{
+    font-size: var(--md-text);
+    font-weight: 800;
+    
+    
+}
+.isValidcoAppAddrDoc {
+    width: 250px;
+    text-align: -webkit-center;
+    display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,24 @@
+/* .ButtonControls_resize{
+margin-top: 82px;
+}
+
+@media only screen and (max-width:850px){
+    .ButtonControls_resize{
+        margin-top: 25px;
+        }
+} */
+.body_container{
+min-height: 75vh;
+display: flex;
+flex-flow: column wrap;
+align-items: center;
+}
+
+@media only screen and (max-width:850px){
+    .body_container{
+        min-width: 75vh;
+    }
+    .noneContent {
+        display: none;
+      }
+}

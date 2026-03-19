@@ -1,0 +1,21 @@
+.smallLabel{
+    font-weight: 800;
+    font-size: 15px;
+    margin-bottom: 19px;
+    color: var(--bg-dark);
+}
+#emptyArr{
+    display: none;
+}
+.isValidArr{
+    margin-bottom: 0px;
+}
+.resiAddress{
+    margin-left: 5%;
+}
+ @media (max-width:850px){
+    .resiAddress{
+        max-height: 65.4vh !important;
+
+      }
+ }

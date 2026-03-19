@@ -1,0 +1,14 @@
+.document_label {
+  word-break: break-word;
+  width: 282px;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 25px;
+  margin: auto;
+  margin: 5% auto auto 10%;}
+@media only screen and (max-width: 600px) {
+  .document_label {
+    width: 250px;
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,45 @@
+.mbl_mobileNumber {
+
+    font-family: var(--font-family);
+    font-family: var(--font-family);
+    display: flex;
+    flex-flow: column wrap;
+    margin-left: 8%;
+    font-weight: 800;
+    font-size: 21px;
+    margin-top: 50px;
+}
+.mobile_number_inline{
+    min-height: 75vh;
+}
+@media only screen and (min-width: 850px) {
+    .loginpage_btn {
+      display: flex;
+     justify-content: flex-end;
+     margin-right: 225px
+    }
+  }
+
+  .mobile_center{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+  }
+
+@media only screen and (max-width:600px){
+  .mobile_center{
+
+    margin-top: 0;
+  }
+}
+@media only screen and (max-width:850px){
+  .loginpage_btn{
+    display: flex;
+    justify-content: center !important;
+  }
+}
+@media (max-height:550px){
+  .mbl_mobileNumber{
+    display: block;
+  }
+}

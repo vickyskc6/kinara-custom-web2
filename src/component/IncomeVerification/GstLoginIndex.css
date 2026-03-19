@@ -1,0 +1,62 @@
+.page_header {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: 800;
+    font-size: 18px;
+    line-height: 25px;
+    color: #484848;
+}
+
+.page_2header {
+    font-family: var(--font-family);
+    font-style: normal;
+    letter-spacing: 1px;
+    font-weight: 590;
+    font-size: 15px;
+    line-height: 25px;
+    color: #484848;
+}
+
+.link {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: normal;
+    font-size: 15px;
+    line-height: 25px;
+    color: blue;
+}
+
+.GST_login {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 25px;
+    color: #ffffff;
+}
+
+.Modal {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    right: 0%;
+    bottom: 0%;
+    background-color: rgba(0, 0, 0, 0.69);
+}
+
+.spinner_Modal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 241px;
+}
+
+.children {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 77px;
+}
+@media (max-width:500px){
+    .gstLoginContainer{max-width: 90vw !important;}
+}

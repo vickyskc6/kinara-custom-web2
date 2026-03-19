@@ -1,0 +1,93 @@
+.spa {
+  text-align: center;
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 33px;
+  color: #484848;
+}
+
+.appComplete {
+  display: flex;
+  justify-content: flex-end;
+  width: 84%;
+  /* margin-top: 200px; */
+}
+@media (max-width: 600px) {
+  .sencondInnerDiv {
+    display: flex;
+    justify-content: center;
+    margin-top: 5%;
+  }
+}
+
+@media (min-width: 600px) {
+  .sencondInnerDiv {
+    display: flex;
+    justify-content: center;
+    margin-top: 10%;
+  }
+}
+.thirdInnerDiv {
+  max-width: 400px;
+  margin: auto;
+}
+.finalMsg {
+  font-size: 18px;
+  display: block;
+  width: 250px;
+}
+
+.findInner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+.finalParent {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+@media (min-width: 850px) {
+  .finalMsg {
+    font-size: 18px;
+    display: block;
+    width: 250px;
+  }
+
+  .findInner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 75vh;
+  }
+  .finalParent {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80vh;
+  }
+}
+@media (max-width: 850px) {
+  .sencondInnerDiv > img {
+    height: 40vh;
+  }
+  .parent {
+    display: flex;
+    flex-direction: column;
+    height: 90vh;
+  }
+  .thirdInnerDiv {
+    max-width: 400px;
+    margin-top: auto;
+  }
+  .appComplete {
+    margin-top: 0;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+  }
+}

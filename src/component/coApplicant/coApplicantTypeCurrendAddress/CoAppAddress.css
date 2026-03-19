@@ -1,0 +1,12 @@
+.typeAddrcheckBox{
+    max-width: 380px;
+    font-size: var(--md-text);
+    margin-bottom: 2%;
+}
+.ant-checkbox + span {color: var(--dark-text);}
+@media (max-width:500px) {
+    .typeAddrcheckBox{max-width: 80vw;}
+}
+.ant-checkbox-inner{
+    border: 1px solid var(--primary-color);
+}

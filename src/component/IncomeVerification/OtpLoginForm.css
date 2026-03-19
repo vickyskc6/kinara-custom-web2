@@ -1,0 +1,107 @@
+.otp_container {
+  width: 300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+  margin-bottom: 6%;
+}
+.opt_input_wraper {
+  height: 51px;
+  width: 51px;
+  border: 1.5px solid #484848;
+  border-radius: 50%;
+}
+
+input[type='tel'].otp {
+  font-family: var(--font-family);
+  margin-left: 13px;
+  width: 22px !important;
+  /* margin-left: 31%; */
+  margin-top: -2px;
+  overflow: hidden;
+  font-size: var(--xl-text);
+  line-height: auto;
+  border-bottom: 1.5px solid #484848 !important;
+  box-sizing: border-box;
+  padding: 0;
+}
+.library_input {
+  display: flex;
+  justify-content: space-evenly;
+  width: 300px;
+  align-items: center;
+}
+.library_input > div {
+  height: 51px;
+  width: 51px;
+  border: 1.5px solid #484848;
+  border-radius: 50%;
+}
+.user_mobile_number {
+  font-size: 21px;
+  line-height: 29px;
+  font-family: var(--font-family);
+  color: var(--dark-text);
+  text-align: center;
+}
+.user_number {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 41px;
+}
+.Get_otp_btn {
+  min-width: 111px;
+  max-width: 165px;
+  min-height: 27px;
+  background: #ffffff;
+  border: 1.5px solid var(--primary-color);
+  box-sizing: border-box;
+  border-radius: 30px;
+  color: var(--dark-text);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  outline: none;
+  align-self: center;
+}
+.Get_otp_btn:hover {
+  color: #ffffff;
+  background-color: var(--primary-color);
+}
+.otp_buttons {
+  text-align: -webkit-center;
+  width: 300px;
+  display: flex;
+  /* text-align: center; */
+  justify-content: space-around;
+  margin: auto;
+}
+
+@media only screen and (max-width: 650px) {
+  .otp_container {
+    margin-bottom: 9%;
+  }
+}
+
+.errorStyle {
+  border-color: var(--primary-color);
+}
+.Modal {
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  right: 0%;
+  bottom: 0%;
+  background-color: rgba(0, 0, 0, 0.69);
+}
+.children {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 77px;
+  border-radius: 50px;
+}

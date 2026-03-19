@@ -1,0 +1,29 @@
+.Req_amd {
+  font-weight: 800;
+  font-size: 54px;
+  line-height: 74px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--font-family);
+  color: #484848;
+  margin-top: 40px;
+}
+.loanRange_number {
+  width: 286px;
+  font-size: 15px;
+  line-height: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+  margin-left: 10px;
+}
+.billDiscounting{
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+  font-weight: 600;
+
+}

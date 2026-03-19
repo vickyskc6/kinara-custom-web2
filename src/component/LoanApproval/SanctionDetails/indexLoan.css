@@ -1,0 +1,103 @@
+.loan {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    margin-top: 2%;
+    max-width: 330px;
+    max-height:70vh;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+.netBanking {
+    display: flex;
+    flex-direction: column;
+    width: 330px;
+}
+
+.loan_inside {
+    display: flex;
+    flex-direction: column;
+    /* margin-top: 2%; */
+   
+    width: 330px;
+    min-height: 200px;
+    max-height:60vh ;
+    /* justify-content: space-between; */
+    padding: 20px;
+}
+
+.loan_Details_inside {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2%;
+    width: 330px;
+    height:auto;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.loan_second_inside {
+    display: flex;
+    flex-direction: column;
+    margin-top: -37px;
+    width: 330px;
+    height: auto;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.sanction_text {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: 800;
+    font-size: 22px;
+    line-height: 28px;
+    color: #484848;
+    margin-top: 10px;
+}
+
+.sanction_Accept_text {
+    font-family: var(--font-family);
+    text-align: start;
+    font-style: normal;
+    font-weight: 800;
+    font-size: 22px;
+    line-height: 33px;
+    color: #484848;
+}
+
+.sanction_Accept_text_2 {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 20px;
+    color: #484848;
+}
+
+.sanction_duplicate_text {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 33px;
+    color: #484848;
+}
+
+.sanction_second_text {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 33px;
+    margin-top: 10px;
+    color: #484848;
+}
+
+@media(max-width:850px) and (max-height:545px){
+    .loan_inside {
+        max-height: 50vh;
+    }
+ 
+}

@@ -1,0 +1,50 @@
+.change {
+    background: #FFFFFF;
+    border: 1px solid #CC363F;
+}
+
+.change:hover {
+    background: #87C89E;
+    border: 1px solid #87C89E
+}
+
+.rupee_symbol {
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: 800;
+    font-size: 20px;
+    line-height: 29px;
+    color: #484848;
+}
+
+.notHypo{
+    font-family: var(--font-family);
+    font-style: normal;
+    font-weight: 800;
+    font-size: 23px;
+    letter-spacing: 1px;
+    line-height: 33px;
+    color: #484848;
+}
+.property_container{
+    margin-top: 3%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 310px;
+    max-height:50vh;
+    overflow:hidden auto;
+}
+
+@media(max-height:599px){ .property_container{max-height:44vh;}}
+@media(max-width:850px){
+    .notHypo{
+        font-size: 19px;
+        line-height: 28px;
+        
+    }
+    .machineList{
+        max-height: 43vh;
+    }
+    
+}

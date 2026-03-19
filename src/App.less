@@ -1,0 +1,593 @@
+@import "~antd/dist/antd.less";
+@font-face {
+  font-family: "kinara-custom-font";
+  src: url(./assets/fontFamaily/avenir_roman.ttf);
+}
+
+body {
+  min-height: 100vh;
+  background-image: url(./assets/images/BackgroundImg.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #cc363f;
+  --font-family: "kinara-custom-font";
+  --font-style: normal;
+  --font-weight: normal;
+  --xxl-text: 36px;
+  --xl-text: 27px;
+  --dark-text: rgba(72, 72, 72, 1);
+  --lg-text: 24px;
+  --sm-text:12px;
+  --md-text: 18px;
+  --md-height: 25px;
+  --green-color: #87c89e;
+  --bg-dark: #484848;
+}
+.backgroundImgNone {
+  background-color: #ffffff;
+}
+.App {
+  margin: 0;
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: normal;
+  box-sizing: border-box;
+  overflow-y: visible;
+  overflow-x: hidden;
+  min-height: 100vh;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -o-user-select: none;
+  user-select: none;
+}
+
+//chatbot override css
+
+input {
+  background: transparent;
+  border-radius: 0px;
+}
+.disPlayNone {
+  display: none;
+}
+.input_txt {
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: 1.5px solid var(--primary-color);
+  outline: none;
+  font-size: var(--lg-text);
+  line-height: 33px;
+  background: transparent;
+}
+::-webkit-input-placeholder {
+  font-size: 20px;
+  line-height: 20px;
+  padding: 0px;
+  vertical-align: bottom;
+  color: rgb(194, 187, 187);
+}
+
+.mediumText,
+.docListTitle {
+  font-size: var(--md-text);
+}
+.docListTitle {
+  font-weight: 800;
+  text-align: center;
+}
+.md-height {
+  max-height: 63vh;
+  min-width: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.document_container {
+  box-sizing: border-box;
+  display: flex;
+  flex-flow: column wrap;
+  align-items: center;
+
+  justify-content: flex-start;
+}
+.document_container::after {
+  content: "";
+}
+
+::-webkit-scrollbar {
+  width: 3px;
+}
+::-webkit-scrollbar-track {
+  border-radius: 0px;
+  background: #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 0px;
+}
+
+button {
+  outline: none;
+  cursor: pointer;
+}
+
+.has-error .ant-input,
+.has-error .ant-input:hover {
+  background-color: transparent !important;
+}
+
+.ant-slider-track {
+  background-color: var(--primary-color) !important;
+}
+.ant-slider-handle:focus {
+  box-sizing: none !important;
+}
+.ant-slider-rail {
+  background-color: rgba(229, 229, 229, 1) !important;
+}
+
+.ant-input[disabled] {
+  color: var(--dark-text) !important;
+  background-color: transparent !important;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
+.mobleExtention {
+  width: 59.79px;
+  margin-right: 10px;
+  font-size: var(--lg-text);
+  padding-right: 0px;
+}
+@media (max-width: 850px) {
+  .autonom8-widget {
+    right: 2% !important;
+  }
+}
+
+@media (min-width: 850px) {
+  .md-height {
+    margin-top: 35px;
+  }
+  .button_control_wraper {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    margin-left: 80px;
+    height: 90px;
+  }
+  .StatusNextHide {
+    display: flex;
+    margin-left: 12%;
+    justify-content: flex-start;
+  }
+
+  .hideButton,
+  .hideButtons {
+    visibility: hidden;
+  }
+}
+
+
+@media only screen and (min-height: 600px) {
+  .document_container {
+    min-height: 75vh;
+  }
+}
+
+#next_button_hide {
+  visibility: hidden;
+}
+@media (min-width: 850px) {
+  .status_slider_top {
+    display: none;
+  }
+}
+@media (max-width: 850px) {
+  .button_control_wraper {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    height: 90px;
+  }
+  .md-height {
+    max-height: 62.5vh !important;
+  }
+  .horizontalCenterAlign {
+    display: flex;
+    justify-content: center;
+  }
+  .normal_Container {
+    min-width: 90vh;
+    padding: 0;
+  }
+  .document_container {
+    min-height: 75vh;
+    padding: 0;
+  }
+  .document_container.isSliderTopTrue {
+    margin-top: 0;
+  }
+  .status_slider {
+    display: none;
+  }
+  .status_slider_top {
+    display: block;
+    margin-top: 20px;
+    margin-left: -3%;
+  }
+
+  .centerAlign_nextBtn {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+  .hideButton,
+  .hideButtons {
+    display: none;
+  }
+
+  .sm-mobileView .mobileNum_msg {
+    width: 300px;
+  }
+
+  .md-Mobile-height {
+    height: 424px;
+  }
+  #udyamcontainer {
+    max-height: 53vh !important;
+  }
+  // tooltip font size change
+  .ant-tooltip-inner {
+    font-size: 12px;
+  }
+}
+
+.lg-height {
+  min-height: 75vh;
+}
+
+// //ipad css styles
+@media only screen and (max-width: 1100px) {
+  .status_slider_bottom_responsive {
+    margin-left: 104px;
+  }
+}
+
+@media only screen and (min-width: 1100px) {
+  .status_slider_bottom_responsive {
+    margin-left: 200px;
+  }
+}
+
+@media only screen and (min-width: 330px) and (max-width: 850px) {
+  .howOldYourbusinessLab.increment_degrement_label {
+    font-size: 20px;
+  }
+}
+
+
+.localityList {
+  margin-left: -14%;
+}
+.eligibilitySucess_wraper > .img_wraper > img {
+  width: 52vh;
+}
+
+@media (max-width: 480px) {
+  .sm-mobileView {
+    margin: auto;
+    font-size: var(--md-text) !important;
+  }
+  .sm-mobileView .mobileNum_msg {
+    width: 255px;
+  }
+  .user_mobile_number {
+    margin-top: 45px;
+  }
+  .sm-mobileView .ack_wraper {
+    width: 275px;
+    margin: auto;
+    text-align: center;
+    font-size: 18px;
+  }
+  .sm-mobileView .ack_link a {
+    font-size: 18px;
+  }
+  .mobile_center,
+  .otp_doc {
+    margin-top: 0 !important;
+    font-size: var(--md-text);
+    min-height: 75vh;
+  }
+
+  .sm-mobileView .mbl_mobileNumber {
+    font-size: 19px;
+  }
+  .sm-mobileView .mobileNumber.input_txt {
+    width: 175px;
+  }
+
+  .sm-mobileView .card_message_wraper {
+    margin: auto;
+  }
+  .sm-mobileView-btnWraper.button_control_wraper {
+    margin-bottom: 30px;
+  }
+
+  .sm-mobileView .increment_degrement_label {
+    font-size: 19px;
+  }
+  .sm-mobileView .antdRF_input_txt.ant-input,
+  .ant-input-number-input {
+    width: 250px !important;
+    margin-left: 10px;
+    font-size: 18px;
+  }
+  .sm-mobileView-card-wraper .listOf_business_wraper {
+    width: 250px;
+    margin-left: -30px !important;
+  }
+
+  .sm-mobileView .listOf_business_wraper {
+    width: auto;
+    margin-left: -40px;
+  }
+  .sm-mobileView .antdRf_label_strong {
+    width: 280px;
+    font-size: 20px;
+    margin: auto;
+  }
+  .sm-mobileView .antdRf_label_light {
+    width: 280px;
+    font-size: 19px;
+    margin: auto;
+  }
+
+  .label_wraper {
+    min-width: 290px;
+    max-width: -webkit-fit-content;
+    max-width: -moz-fit-content;
+    max-width: fit-content;
+  }
+
+  .sm-mobileView .ant-slider.custom_slider,
+  .sm-mobileView .loanRange_number {
+    width: 240px;
+    margin-left: 25px;
+  }
+  .sm-mobileView .Req_amd {
+    font-size: 30px;
+    margin-top: auto;
+  }
+  .sm-mobileView .bottom_text_NumToLetter > .Bold_text {
+    margin-top: auto;
+    margin-left: 7px;
+  }
+  .sm-mobileView .message_wraper {
+    font-size: 19px;
+    margin: auto;
+    width: 260px;
+  }
+  .sm-mobileView .eligibilitySucess_wraper > .img_wraper > img {
+    width: 260px;
+    margin-left: 10px;
+  }
+  .title > .text {
+    font-size: var(--md-text);
+    text-align: center;
+  }
+  .sm-mobileView .ant-form-item-children {
+    display: flex;
+    align-items: center;
+  }
+  .sm-mobileView .antdRf_Dashed_input {
+    width: 250px;
+    margin-left: 11px;
+  }
+  .sm-mobileView .addBackground > span,
+  .sm-mobileView .listOf_business > li > div > p > span {
+    font-size: 15px;
+    font-weight: 400;
+  }
+  .sm-mobileView .listOf_business > li > div {
+    width: 250px;
+  }
+  .status_slider_top .ant-slider.ant-slider-with-marks.slider {
+    width: 245px !important;
+  }
+  .status_slider_top .slider .ant-slider-mark-text {
+    margin-top: -8%;
+    margin-left: 2.3%;
+  }
+  .sm-mobileView .contactUslabelName_wraper {
+    width: auto;
+    // margin-right: 10px;
+  }
+  .contactUs_wraper.sm-mobileView > div > img {
+    width: 260px;
+  }
+  .contactUs_wraper.sm-mobileView > .cotactUsTopLabel.mobileView {
+    font-size: 23px;
+    font-weight: 800;
+  }
+
+  //main applicant small device mobile view
+  .sm-mobileView .lg-card {
+    width: 266px;
+    min-height: 45px;
+    margin-left: 5px;
+  }
+  .sm-mobileView .md-card {
+    width: 250px;
+    height: 36px;
+    margin-left: 10px;
+  }
+  .sm-mobileView .coApp_label {
+    font-size: 18px;
+    width: 90%;
+    margin: auto;
+  }
+  .sm-mobileView .card_item {
+    font-size: 15px;
+    margin-bottom: 15px;
+  }
+  .card_item_span {
+    line-height: 19px;
+  }
+  .localityList {
+    margin-left: -6%;
+  }
+
+  .sm-mobileView .docListContainer {
+    max-width: 329px;
+    max-height: 280px;
+    background-color: #ffffff;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    margin-left: -16px;
+  }
+
+  //next button style
+  .lg-btn {
+    width: 150px;
+    font-size: 15px;
+  }
+
+  .x-longBtn {
+    min-width: 249px !important;
+    font-size: 15px !important;
+    max-width: 251px;
+  }
+  .xxs-card {
+    min-height: 41px;
+  }
+
+  .currentAddress_label {
+    line-height: 20px;
+  }
+  .otpContainer{
+    margin-top: 0px;
+    overflow: visible !important;
+
+  }
+
+  ///antd label padding and margin
+}
+@media (max-width: 288px) {
+  .sm-mobileView .otp_container {
+    margin-left: -5px;
+    width: 100vw;
+  }
+}
+
+.split_evently {
+  display: flex;
+  flex-flow: column wrap;
+  align-items: center;
+}
+
+.loading_msg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5em;
+  font-size: 18px;
+}
+.loading_msg.center {
+  justify-content: flex-start;
+  margin-left: 35px;
+}
+
+.numToLetter_moneySign {
+  font-size: 21px;
+  line-height: 11px;
+  text-align: center;
+  margin-right: 30px;
+}
+
+.topSingleLabel {
+  width: 286px;
+  height: 126px;
+  font-weight: 800;
+  font-size: var(--lg-text);
+  line-height: 33px;
+
+  color: var(--dark-text);
+}
+
+//udyog aadhar or word
+.udyogAadharOr {
+  text-align: center;
+  margin: 7% 23% 5% auto;
+  font-size: 21px;
+}
+.mobileViewCenter {
+  margin-left: 5%;
+}
+.mobileHeight {
+  min-height: 50.5vh !important;
+  height: 53vh;
+  max-height: 56vh !important;
+}
+.mobileDoc_container {
+  min-height: 60vh !important;
+  // height: 70vh;
+  max-height: 90vh !important;
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+
+
+@media (max-height: 600px) {
+  .mobileHeight {
+    min-height: auto !important;
+    // height: 45vh;
+    max-height: 45vh !important;
+    overflow-y: scroll;
+    overflow-x: hidden;
+  }
+  .fitMblView{
+    max-height: 53vh!important;
+    height: 50vh !important;
+    min-height: 48vh !important;
+  }
+}
+.panNotAvailTxt {
+  max-width: 500px;
+  font-size: 23px;
+  font-weight: 600;
+  margin-left: 4%;
+  margin-right: 6%;
+}
+@media (max-height: 500px) {
+  .mobileHeight {
+    height: auto;
+  }
+  .mobileDoc_container {
+    height: auto;
+    max-height: none !important;
+  }
+}
+
+
+.verloop-livechat-logo{
+  background-image: url('./assets/images/chatIcon.jpg') !important;
+  -webkit-border-radius: 50% !important;
+  -moz-border-radius: 50% !important;
+  border-radius: 50% !important;
+  background-size: cover !important;
+}

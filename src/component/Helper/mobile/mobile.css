@@ -1,0 +1,32 @@
+
+.mobileNumber{
+  width:215.24px;
+}
+input {
+    border-top: none;
+    border-left: none;
+    border-right: none; 
+    border-bottom: 1.5px solid var(--primary-color);
+    outline: none;
+    font-size: var(--lg-text);
+    line-height: 33px;
+}
+.tick_mark{
+  background: var(--green-color);
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: -8%;
+
+}
+.hide{
+  visibility: hidden;
+}
+.mobileNum_msg{
+  width: 500px;
+  font-size: 15px;
+  margin-top: 22px;
+}

@@ -1,0 +1,78 @@
+.card_container {
+  margin-top: 17px;
+}
+.card_item {
+  background: #ffffff;
+  border: 1.5px solid #cc363f;
+  box-sizing: border-box;
+  border-radius: 30px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  color: var(--dark-text);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 25px;
+  margin-bottom: 20px;
+  font-family: var(--font-family);
+  cursor: pointer;
+}
+.lg-card {
+  width: 283px;
+  min-height: 45px;
+}
+
+.md-card {
+  width: 283px;
+  height: 36px;
+}
+
+.sm-card {
+  width: 210px;
+  height: 36px;
+}
+.xs-card .card_item_span,
+.xxs-card .card_item_span {
+  margin: 0% !important;
+}
+.xxs-card,
+.xs-card {
+  width: 141px;
+  height: 45px;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 29px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.xs-card {
+  width: 180px;
+}
+.card_item_span {
+  margin-left: 25px;
+}
+#Success_bg,
+.card_item:hover {
+  background-color: var(--green-color);
+  color: #ffffff;
+  border: none;
+  outline: none;
+}
+.cardLabel {
+  margin: "auto auto 22px 20px";
+}
+.leftAlign {
+  /* margin-left: -45px; */
+  margin-bottom: 10px;
+}
+.centerAlign {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column wrap;
+}
+
+.mdTextCard{
+  font-size: 15px;
+}

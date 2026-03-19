@@ -1,0 +1,93 @@
+.title {
+  /* position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 74.29%;*/
+  height: 75px;
+  background: var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  width: 100vw;
+}
+.text {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: 800;
+  font-size: var(--lg-text);
+  line-height: 33px;
+  text-align: center;
+}
+
+.header_exit {
+  min-height: 14px;
+  width: auto;
+  position: absolute;
+  left: 0px;
+  background-color: transparent;
+  outline: none;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  min-width: 8%;
+}
+
+.phoneIcon {
+  outline: none;
+  background: var(--primary-color);
+  border: none;
+  /* margin-left:auto 10px auto 20px; */
+  min-width: 10%;
+}
+
+.addFlex .header_exit {
+  position: static;
+  line-height: 0%;
+}
+.addFlex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#hideBtn {
+  visibility: hidden;
+}
+#showBtn {
+  visibility: visible;
+}
+.kinaraLogo {
+  width: 6em;
+  filter: brightness(10);
+}
+@media (max-width:850px){
+
+  #mobileDivceDetect {
+    height: 115px;
+  }
+  #mobileDivceDetect > .text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    height: 100%;
+    width: 85vw;
+    margin-bottom: -4%;
+    margin-right: -2vw;
+  }
+  #mobileDivceDetect > .header_exit {
+    display: none;
+  }
+  #mobileDivceDetect>.phoneIcon{
+    min-height: 100px;
+    display: flex;
+  }
+}
+
+
+/* @media only screen and (max-width:400px){
+  #showBtn{
+    visibility: hidden;
+  }
+} */

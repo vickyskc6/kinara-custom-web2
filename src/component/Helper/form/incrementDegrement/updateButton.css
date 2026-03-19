@@ -1,0 +1,66 @@
+.update_buttons {
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 0px;
+  width: 30px;
+  height: 30px;
+  color: #ffffff;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.update_buttons:disabled {
+  cursor: not-allowed;
+  background-color: #cc3640c7;
+}
+
+.Bank_Counts_wrapper {
+  min-width: 286px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px; 
+}
+.howOldBusiness_wrapper {
+  min-width: 250px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.Increment_degrement_wraper{
+    display: grid;
+    grid-template-columns: auto;
+    grid-row-gap:20px;
+
+}
+.increment_degrement_label{
+   font-size: 30px;
+    max-width: 300px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    font-family: var(--font-family);
+}
+.Bank_Counts_Container{
+  width: 286px;
+  display: flex;
+  flex-flow: column wrap;
+  align-items: center;
+  justify-content: flex-start;
+}
+.howOldYourBusiness_container{
+     min-width: 278px;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    justify-content: flex-start;
+}
+@media(max-width:850px){
+  .Bank_Counts_wrapper{height: 10vh;}
+}

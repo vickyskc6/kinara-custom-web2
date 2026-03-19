@@ -1,0 +1,53 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    position: relative;
+    margin-top: 3%;
+    margin-right:2%,
+
+}
+.containHeader{
+    font-family:var(--font-family);
+    font-style: normal;
+    font-weight:bold;
+    font-size: 21px;
+    line-height: 29px;
+    color:black;
+    position: relative;
+}
+.notes{
+    position: relative;
+    top:10px;
+    width:250px
+}
+
+.noteWord{
+    font-family:var(--font-family);
+    font-style: normal;
+    font-weight:600;
+    font-size: 15px;
+    line-height: 20px;
+    color:black;
+    
+}
+.noteInfo{
+    font-family:var(--font-family);
+    font-style: normal;
+    font-weight:lighter;
+    font-size: 16px;
+    padding-left: 5px;
+    line-height: 28px;
+    color:black;
+}
+.takeAction{
+    width:300px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top:30px;
+    justify-content: center;
+    padding:10px;
+    align-items: center;
+    max-height: 100px;
+}

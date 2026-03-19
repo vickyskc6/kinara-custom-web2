@@ -1,0 +1,8 @@
+.totalCost{
+    font-size: 18px;
+    font-weight: 800;
+}
+.machineQuantity{
+    width:100px ;
+    overflow: hidden;
+}

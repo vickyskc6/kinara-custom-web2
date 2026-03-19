@@ -1,0 +1,38 @@
+.Back_btn {
+    width: 45px;
+    height: 45px;
+    background: #ffffff;
+    border: 1.5px solid var(--primary-color);
+    border-radius: 50%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    outline: none;
+    font-size: 20px;
+
+}
+
+.Back_btn:active{
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+.Back_btn:active svg{
+    -webkit-filter: brightness(6.6);
+            filter: brightness(6.6);
+}
+.exittextMsg{
+    width: 90px;
+    height: 45px;
+    font-size: 21px;
+    border-radius: 30px;
+}
+.exittextMsg:hover{
+    color: #ffffff;
+    background-color: var(--primary-color);
+    border: none;
+}
+.smallText{
+    font-size: 12px;
+    font-weight: 700;
+}

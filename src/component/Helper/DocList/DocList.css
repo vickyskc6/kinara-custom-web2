@@ -1,0 +1,28 @@
+.docListContainer{
+    max-width: 400px;
+    min-height: 150px;
+    max-height: 318px;
+    background-color: #ffffff;
+    overflow-y: scroll;
+    font-size: var(--md-text)
+}
+.docList {
+    cursor: pointer;
+    line-height: 30px;
+    display: flex;
+    /* display: flex;
+    justify-content: space-between; */
+}
+.docList:hover>.businessType_double_circle{
+    visibility: visible;
+    cursor: pointer;
+}
+.DocList_content{
+    width: 330px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.lineHeightMore{
+    margin-bottom: 2vh;
+}

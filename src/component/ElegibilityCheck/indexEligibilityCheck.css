@@ -1,0 +1,135 @@
+.tempHide {
+  display: none;
+}
+.tempCenter {
+  margin: auto;
+}
+
+.loanTypeParent {
+  max-height: 170px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 120px;
+}
+.lonTypeCard {
+  font-size: 18px;
+  font-weight: 800;
+  min-width: 235px;
+  max-width: 255px;
+  
+  border: 1.75px solid var(--primary-color);
+  height: 35px;
+  border-radius: 20px;
+  text-align: center;
+  cursor: pointer;
+  background-color: transparent;
+}
+.lonTypeCard:hover {
+  background-color: var(--green-color);
+  color: #ffff;
+  outline: none;
+  border: none;
+}
+
+.loanTypeAmtMonth {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+}
+@media screen and (max-width: 580px) {
+  .loanTypeAmtMonth {
+    max-width: 79vw;
+  }
+}
+.antBtn:hover {
+  color: aliceblue;
+  background-color: var(--primary-color);
+}
+.next_button_hide {
+  visibility: hidden;
+}
+.coAppDetails_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+.coAppDetails_container > p:first-child {
+  font-weight: 800;
+  font-size: 18px;
+}
+.coAppDetails_container > p:nth-child(2) {
+  font-weight: 600;
+  font-size: 15px;
+}
+@media screen and (max-width: 580px) {
+  .coAppDetails_container > p:first-child {
+    font-weight: 800;
+    font-size: 15px;
+  }
+  .coAppDetails_container > p:nth-child(2) {
+    font-weight: 600;
+    font-size: 13px;
+  }
+}
+
+
+/* pop card */
+.assetPurchase-popCard{
+height: 301;
+  max-width: 374px;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.first-children{
+  height: 174px;
+  background-color: var(--primary-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.second-children{
+  height: 125px;
+  background-color: #ffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.first-children-child {
+  width: 82%;
+  font-size: 19px;
+  color: #fff;
+}
+.closeIcon{
+  position: relative;
+  left: 79%;
+  top: -39%;
+  color: white;
+  zoom: 1.5;
+  border-radius: 50%;
+  padding: 6px;
+  cursor: pointer;
+  height: 30px;
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* rotate: 0deg; */
+}
+.closeIcon:hover{
+  background-color: var(--primary-color);
+  /* rotate: 90deg; */
+  /* transition: rotate 1s; */
+}
+.smallText{
+  font-size: 14px;
+}
+.maxHeight{
+  height: auto;
+  min-height: 30px;
+}

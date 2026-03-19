@@ -1,0 +1,11 @@
+.aadhar_sideMsg{
+    font-size: var(--lg-text);
+    text-align: center;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+@media (max-width:850px) {
+    .aadhar_sideMsg{font-size: 18px;}
+    
+}

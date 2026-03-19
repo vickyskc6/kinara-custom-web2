@@ -1,0 +1,24 @@
+@media only screen and(min-width:850px) {
+  .eligibityStatus {
+    min-height: 536px;
+    margin-top: 50px;
+  }
+}
+
+.singleBtn {
+  float: right;
+  margin: auto 20px -10px auto;
+}
+
+@media only screen and (max-width: 850px) {
+  .eligibityStatus {
+    max-height: 70vh !important;
+    overflow-x: hidden;
+    overflow-y: scroll;
+  }
+  .singleBtn {
+    margin: auto;
+    float: none;
+    text-align: center;
+  }
+}

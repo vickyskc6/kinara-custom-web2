@@ -1,0 +1,191 @@
+.Nomi-one-{
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: 800;
+  font-size: 23px;
+  line-height: 29px;
+  color: #484848;
+}
+.Nomi-one-Tamil{
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: 800;
+  font-size: 21px;
+  line-height: 29px;
+  color: #484848;
+}
+.based-language-{
+  padding: 2%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-width: 350px;
+  max-height:69vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.based-language-Tamil{
+  height:520px ;
+  margin-top: 1%;
+  overflow-y:scroll;
+  overflow-x:hidden;
+  padding: 2%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 370px;
+  max-height:66vh;
+}
+
+.Nomi-two {
+  font-family: var(--font-family);
+  margin-top: 20px;
+  font-style: 800px;
+  font-weight: bold;
+  font-size: 17px;
+  line-height: 24px;
+  color: #484848;
+}
+
+.Nomi-three {
+  margin-top: 20px;
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 24px;
+  color: #484848;
+}
+
+.change_Nomi {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 24px;
+  color: #484848;
+}
+
+.change_2_Nomi {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 24px;
+  color: #ffffff;
+}
+
+.nominees {
+  width: 300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-flow: wrap;
+  justify-content: space-between;
+  /* background-color: yellow; */
+}
+
+.nominees > .nominee_list {
+  background: #ffffff;
+  border: 1.5px solid #cc363f;
+  box-sizing: border-box;
+  border-radius: 20px;
+  width: 120px;
+  height: 35px;
+  display: inline-block;
+  margin: 13px;
+}
+
+.nominee_list {
+  font-weight: 500;
+  font-size: 1.2em;
+  line-height: 20px;
+  text-align: center;
+  padding: 5px;
+  color: rgba(72, 72, 72, 1);
+}
+
+#Success_bg,
+.nominee_list:hover {
+  background-color: var(--green-color);
+  color: #ffffff;
+  border: none;
+  outline: none;
+}
+
+.dob {
+  display: flex;
+  justify-content: space-evenly;
+  font-size: 30px;
+  width: 300px;
+  align-items: center;
+}
+
+.dob > div {
+  height: 51px;
+  width: 51px;
+}
+@media (max-width: 850px) {
+  .nomineeFfooter {
+    display: flex;
+    width: 81% !important;
+  }
+  #mobileDivceDetect~.nomineeFfooter{
+    width: 95% !important;
+  }
+  .nomineeDetailsContainer{
+    max-height: 55vh;
+    overflow: hidden auto;
+  }
+}
+
+/* .nominee_list:hover {
+    background-color: #cc363f;
+    color: #ffff;
+    cursor: pointer;
+} */
+
+.nomineeCOApp{
+  background-color: #FFFFFF !important;
+  border: 1px solid #CC363F !important;
+  min-width: 169px !important;
+  margin-bottom: 10px !important;
+color: black  !important;
+
+}
+.nomineeCOApp:hover{
+  color: #ffffff !important;
+  border: 1px solid #87C89E !important;
+  background-color: #87C89E !important;
+}
+.centerTxt { max-width: 350px; margin: auto}
+.mdFont{
+  font-size: 21px;
+  font-weight: 700;
+  text-align: center;
+ 
+}
+.downloadBtn{
+  width: 187px;
+    display: inline-block;
+    padding: 5px;
+    outline: none;
+    border: none;
+    background: var(--primary-color);
+    color: #ffff;
+    font-size: 18px;
+    border-radius: 19px;
+    text-align: center;
+    margin: auto;
+   
+
+}
+.downloadBtn:hover{
+  color:#ffffff;
+  cursor: pointer;
+}
+.disableElement{
+  cursor: not-allowed;
+  
+}

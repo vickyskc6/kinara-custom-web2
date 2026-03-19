@@ -1,0 +1,42 @@
+._top {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 286px;
+}
+._top_inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+
+  width: 286px;
+}
+._one_header {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 21px;
+  line-height: 29px;
+
+  color: #484848;
+}
+._two_header {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: bold;
+  font-size: 25px;
+  line-height: 35px;
+
+  color: #484848;
+}
+._top_depth {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2.5px dashed #cc363f;
+  width: 286px;
+  height: 180px;
+  margin-top: 20px;
+
+}

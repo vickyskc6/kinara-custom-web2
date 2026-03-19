@@ -1,0 +1,76 @@
+stages:
+  - npm_build_stage
+  - npm_build_prod
+  - deploy_to_stage
+  - deploy_to_prod
+
+variables:
+  # Make sure GCS_BUCKET value does not have / at the end
+  GCS_BUCKET_STAGING: gs://kinara-cutom-web/kinara/kc-website
+  GCS_BUCKET_PRODUCTION: gs://asia.a8flowapps.autonom8.com/kinara/kc-website
+
+
+
+npm_build_stage:
+  stage: npm_build_stage
+  image: node:10-jessie
+  script:
+    - npm set $A8_NPM_REGISTRY
+    - npm set $A8_NPM_REGISTRY_TOKEN
+    - unset CI
+    - npm install
+    - NODE_OPTIONS="--max_old_space_size=4096" PUBLIC_URL=https://storage.googleapis.com/kinara-cutom-web/kinara/kc-website/staging/ npm run build
+  when: manual
+  artifacts:
+    paths:
+      - build/
+
+npm_build_prod:
+  stage: npm_build_prod
+  image: node:10-jessie
+  script:
+    - npm set $A8_NPM_REGISTRY
+    - npm set $A8_NPM_REGISTRY_TOKEN
+    - unset CI
+    - npm install
+    - NODE_OPTIONS="--max_old_space_size=4096" PUBLIC_URL=https://storage.googleapis.com/asia.a8flowapps.autonom8.com/kinara/kc-website/prod/ npm run build
+  when: manual
+  artifacts:
+    paths:
+      - build/
+
+deploy_to_stage:
+  stage: deploy_to_stage
+  image:
+    name: python:3.11
+    entrypoint: ['']
+  when: manual
+  script:
+    - wget https://storage.googleapis.com/pub/gsutil.tar.gz
+    - tar xfz gsutil.tar.gz -C $HOME
+    - export PATH=${PATH}:$HOME/gsutil
+    - echo $GCP_DEV_PROJECT | base64 -d > $HOME/gcloud-secret.json
+    - echo -e "[Credentials]\ngs_service_key_file = $HOME/gcloud-secret.json" > $HOME/.boto
+    - echo -e "[Boto]\nhttps_validate_certificates = True" >> $HOME/.boto
+    - echo -e "[GSUtil]\ncontent_language = en" >> $HOME/.boto
+    - echo "default_api_version = 2" >> $HOME/.boto
+    - echo "default_project_id = a8platformdev" >> $HOME/.boto
+    - gsutil -h "Cache-Control:public, max-age=31536000" -m rsync -d -r build/ $GCS_BUCKET_STAGING/staging/
+
+deploy_to_prod:
+  stage: deploy_to_prod
+  image:
+    name: python:3.11
+    entrypoint: ['']
+  when: manual
+  script:
+    - wget https://storage.googleapis.com/pub/gsutil.tar.gz
+    - tar xfz gsutil.tar.gz -C $HOME
+    - export PATH=${PATH}:$HOME/gsutil
+    - echo $GCLOUD_DEVOPS_CREDENTIAL | base64 -d > $HOME/gcloud-secret.json
+    - echo -e "[Credentials]\ngs_service_key_file = $HOME/gcloud-secret.json" > $HOME/.boto
+    - echo -e "[Boto]\nhttps_validate_certificates = True" >> $HOME/.boto
+    - echo -e "[GSUtil]\ncontent_language = en" >> $HOME/.boto
+    - echo "default_api_version = 2" >> $HOME/.boto
+    - echo "default_project_id = a8platform" >> $HOME/.boto
+    - gsutil -h "Cache-Control:public, max-age=31536000" -m rsync -d -r build/ $GCS_BUCKET_PRODUCTION/prod/

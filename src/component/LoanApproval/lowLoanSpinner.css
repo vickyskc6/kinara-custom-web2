@@ -1,0 +1,34 @@
+.spa{
+    font-family: var(--font-family);
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 38px;
+text-align: center;
+max-width: 400px;
+}
+
+@media (min-width: 850px) {
+    .hell-white {
+        display: flex;
+        flex-direction: row;
+        margin-left: 20px;
+        padding-top: 100px;
+        background-color: #FFFFFF;
+    }
+
+    .spa{font-size: 18px;}
+
+}
+
+@media (max-width: 850px) {
+    .hell-white {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        background-color: #FFFFFF;
+
+        width: 100%;
+    }
+ 
+}

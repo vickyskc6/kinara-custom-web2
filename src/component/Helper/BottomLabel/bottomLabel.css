@@ -1,0 +1,35 @@
+.bottom_text_NumToLetter{
+    width: 288px;
+    font-size: 21px;
+    line-height: 29px;
+    font-family: var(--font-family);
+    text-align: -webkit-match-parent;
+    word-break:break-word;
+   
+}
+.bottom_text_NumToLetter > .Bold_text {
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 33px;
+    word-break:break-word;
+    margin-bottom: 6px;
+}
+#block {
+    display: flex;
+    flex-direction: column;
+}
+
+
+@media only screen and (max-width:550px){
+    .bottom_text_NumToLetter > .Bold_text, .monthWithSymbol {
+        font-size: 18px;
+    }
+    .bottom_text_NumToLetter{ width: 238px;}
+}
+
+@media only screen and (max-width:329px){
+    .bottom_text_NumToLetter{
+        margin-left: -17px;
+    }
+    
+}
